@@ -1,0 +1,1029 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="format-detection" content="telephone=no"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="AncestrIA"><link rel="apple-touch-icon" href="icone-180.png"><meta name="theme-color" content="#123C35"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; manifest-src 'self'; worker-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>AncestrIA | by SEPOLSE</title>
+<style>
+:root{--forest:#123c35;--deep:#0b2923;--green:#247963;--gold:#d4af65;--paper:#f5f0e4;--ink:#182822;--line:#dedfd4;--white:#fffdf8}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 system-ui,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #247963;outline-offset:3px}header{background:var(--deep);color:var(--paper);display:flex;align-items:center;justify-content:space-between;padding:16px max(20px,calc((100% - 1200px)/2));gap:16px}.brand{display:flex;align-items:center;gap:11px}.brand img{width:50px;height:50px;object-fit:cover;border-radius:12px;border:1px solid var(--gold)}.brand strong{font:30px Georgia,serif;letter-spacing:-1px}.gold{color:var(--gold)}.brand small{display:block;letter-spacing:2px;font-size:10px}.nav{background:var(--forest);padding:0 max(12px,calc((100% - 1200px)/2));display:flex;overflow:auto;gap:6px}.nav button{background:none;color:var(--paper);border:0;white-space:nowrap;padding:14px 17px;border-bottom:3px solid transparent}.nav button.active{color:var(--gold);border-bottom-color:var(--gold)}main{max-width:1200px;margin:auto;padding:24px 20px 70px}.page{display:none}.page.active{display:block}.hero{display:grid;grid-template-columns:1.2fr 1fr;min-height:265px;background:var(--deep);color:var(--paper);border-radius:22px;overflow:hidden;margin-bottom:22px}.hero>div{padding:32px}.hero img{width:100%;height:100%;object-fit:cover;object-position:left center;min-height:265px}.hero h1{font:clamp(32px,5vw,50px)/1.05 Georgia,serif;margin:12px 0}.hero p{color:#e6e3d9;max-width:48ch}.kicker{font-size:12px;color:var(--gold);letter-spacing:2px;text-transform:uppercase}.stats,.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px;min-width:0}.stat strong{display:block;font:36px Georgia,serif;color:var(--forest)}h1,h2,h3{color:var(--forest);margin:0 0 12px}h1{font:36px Georgia,serif}.hero h1{color:var(--paper)}h2{font:24px Georgia,serif}.sub{color:#56675f;margin:0 0 20px}.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.between{justify-content:space-between}.btn,button.primary{background:var(--forest);color:#fff;border:1px solid var(--forest);padding:10px 16px;border-radius:9px;font-weight:650;text-decoration:none;display:inline-block}.btn.goldbtn{background:var(--gold);color:var(--deep);border-color:var(--gold)}.btn.secondary{background:transparent;color:var(--forest);border-color:#a8b6ae}.btn.danger{background:#fff7f3;color:#962d25;border-color:#e6bcb5}.btn.small{font-size:13px;padding:7px 10px}label{display:block;font-weight:600;margin:0 0 5px}input,select,textarea{width:100%;padding:10px 12px;border:1px solid #b9c4bb;border-radius:9px;background:#fff;color:var(--ink)}textarea{resize:vertical;min-height:100px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}.span{grid-column:1/-1}.list{display:grid;gap:10px;margin-top:14px}.person{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:12px;background:white}.avatar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:#e0eae1;color:var(--forest);font-weight:bold}.muted{color:#586d62;font-size:13px}.pill{display:inline-block;padding:3px 9px;border-radius:12px;background:#e1eee2;font-size:12px;color:#235d42}.pill.possivel{background:#f8edcd;color:#765412}.pill.investigacao{background:#e3e9ed;color:#344f5b}.empty{padding:30px;text-align:center;color:#52665a;border:1px dashed #a9baa9;border-radius:12px}.section{margin:24px 0}.tree-wrap{overflow:auto;padding:22px;background:#edf2e9;border:1px solid #cfdace;border-radius:14px}.tree{display:flex;flex-direction:column;align-items:center;gap:23px;min-width:max-content}.tree-level{display:flex;gap:12px;justify-content:center;position:relative}.node{background:#fff;border:1px solid #a8beb0;border-radius:11px;padding:12px 9px;width:155px;text-align:center;position:relative}.node:before{content:'';height:16px;width:1px;background:#9caf9f;position:absolute;top:-17px;left:50%}.tree-level:first-child .node:before{display:none}.node.missing{background:transparent;border-style:dashed;color:#64776a}.node b{display:block;word-break:break-word}.node small{font-size:12px;color:#52665a}.sources{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.source{display:flex;flex-direction:column;gap:9px}.source .btn{align-self:start}.notice{padding:12px 14px;background:#fff4d7;border:1px solid #dcca9d;border-radius:10px;color:#563f10;margin:12px 0}.dialog{border:0;border-radius:18px;max-width:680px;width:calc(100% - 28px);padding:24px;box-shadow:0 12px 60px #0005}.dialog::backdrop{background:#102b24b0}.dialog h2{margin-bottom:16px}.dialog form{margin:0}.status{margin-top:12px;min-height:22px;color:var(--green);font-size:14px}.searchbar{max-width:440px}.footer{font-size:12px;color:#587065;margin-top:20px}.docbody{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;background:#f7f7f0;padding:12px;border-radius:8px}a{color:var(--forest)}@media(max-width:720px){header{padding:12px 16px}.brand strong{font-size:26px}.brand img{width:44px;height:44px}.tagline{display:none}main{padding:18px 12px 40px}.hero{grid-template-columns:1fr}.hero>div{padding:24px}.hero img{min-height:0;height:180px;object-position:left center}.stats{grid-template-columns:repeat(3,1fr);gap:7px}.stat{padding:12px 8px}.stat strong{font-size:27px}.stat span{font-size:11px}.grid,.sources{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.person{grid-template-columns:36px 1fr}.person .row{grid-column:2}.avatar{width:36px;height:36px}.nav button{padding:12px 11px}.card{padding:15px}}
+.brand img{object-position:center}.hero img{object-position:center 40%}.nav button[aria-current]{color:var(--gold);border-bottom-color:var(--gold)}
+.pill.sem{background:#ecebe4;color:#565f58}.person .muted+.pill,.pill+.pill{margin-right:4px}
+.ped,.ped ul{list-style:none;margin:0;padding:0}.ped{min-width:max-content}.ped li{display:flex;align-items:center;position:relative;padding:5px 0}.ped ul{padding-left:22px;position:relative}.ped ul:before{content:'';position:absolute;left:0;top:50%;width:11px;border-top:1px solid #8ea594}.ped ul>li:before{content:'';position:absolute;left:-11px;top:50%;width:11px;border-top:1px solid #8ea594}.ped ul>li:after{content:'';position:absolute;left:-11px;border-left:1px solid #8ea594}.ped ul>li:first-child:after{top:50%;bottom:0}.ped ul>li:last-child:after{top:0;bottom:50%}
+button.node{font:inherit;color:inherit;width:172px;padding:9px;flex:none}button.node:before{display:none}button.node:hover{border-color:var(--green)}button.node.ref{border:2px solid var(--gold)}.node small{display:block}.node.confirmado{border-left:5px solid #2f8559}.node.oficial{border:2px solid #2f8559;border-left-width:6px}.pill.oficial{background:var(--forest);color:#fff}.node.possivel{border-left:5px solid #c59a35}.node.investigacao{border-left:5px solid #7d95a1}
+.kin{margin-top:14px;display:grid;gap:8px}.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--deep);color:#fff;padding:12px 18px;border-radius:10px;z-index:9;max-width:calc(100% - 32px)}.error{color:#962d25}#formStatus{white-space:pre-line;color:#7b4b0b}#formStatus.error{color:#962d25}
+.step summary{cursor:pointer;font-weight:650;color:var(--forest);font-size:17px;display:flex;gap:10px;align-items:center;list-style:none}.step summary::-webkit-details-marker{display:none}.step summary:focus-visible{outline:3px solid #247963;outline-offset:3px}.num{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--forest);color:#fff;font-size:14px}.step.done .num{background:#2f8559}.step.done{background:#f6f7ef}.step li{margin:8px 0}.step ol,.step ul,#findResult ul{padding-left:22px}
+.childbox{border-top:1px solid var(--line);margin:16px 0;padding-top:16px}.famsize{background:#edf2e9;border-radius:10px;padding:10px 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.chip{border:1px solid #a8b6ae;background:#fff;color:var(--ink);border-radius:18px;padding:8px 13px;min-height:40px}.chip:hover{border-color:var(--green)}.check{display:flex;gap:9px;align-items:center;margin:14px 0 4px}.check input{width:20px;height:20px;flex:none}[hidden]{display:none!important}
+.pill.lv-possivel,.pill.lv-hipotese{background:#f8edcd;color:#765412}.pill.lv-nome{background:#ecebe4;color:#565f58}.pill.lv-conflito,.pill.lv-nao{background:#fbe6e1;color:#962d25}#findResult .pill{font-size:15px;padding:5px 13px}
+/* iPhone: letra de 16px nos campos evita o zoom automático; margens respeitam o recorte da tela. */
+@media(max-width:720px){input,select,textarea{font-size:16px}}
+header{padding-top:calc(16px + env(safe-area-inset-top))}main{padding-bottom:calc(70px + env(safe-area-inset-bottom))}.toast{bottom:calc(22px + env(safe-area-inset-bottom))}
+@media(orientation:landscape){body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}}
+</style></head><body>
+<header><div class="brand"><img id="brandImg" alt="AncestrIA" src="data:image/webp;base64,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"><div><strong>Ancestr<span class="gold">IA</span></strong><small>BY SEPOLSE</small></div></div><span class="tagline">Inteligência que conecta gerações.</span><span class="kicker">v0.5.1</span></header>
+<nav class="nav" aria-label="Menu"><button data-page="home" aria-current="page">Início</button><button data-page="guide">Guia de busca</button><button data-page="people">Familiares</button><button data-page="tree">Minha árvore</button><button data-page="sheets">Fichas</button><button data-page="research">Outros sites</button><button data-page="documents">Documentos</button><button data-page="settings">Dados</button></nav>
+<main><div class="notice" id="rescue" hidden>Os dados salvos não puderam ser lidos e foram guardados separadamente. <button class="btn secondary small" onclick="exportRescue()">Baixar cópia de recuperação</button></div>
+<section id="home" class="page active"><div class="notice" id="iosTip" hidden><b>No iPhone, instale antes de cadastrar.</b><ol style="padding-left:22px;margin:8px 0"><li>Toque em <b>Compartilhar</b> (quadrado com uma seta para cima). Se não aparecer, toque antes nos três pontinhos.</li><li>Escolha <b>Adicionar à Tela de Início</b> e confirme.</li><li>Abra o AncestrIA pelo novo ícone e cadastre por lá.</li></ol>O Safari pode apagar os dados de um site que fica dias sem uso, e o que for cadastrado aqui não aparece no ícone.</div><div class="hero"><div><span class="kicker">Sua história começa aqui</span><h1>Descubra suas raízes.</h1><p>Construa sua árvore familiar, organize evidências e explore acervos históricos para encontrar seus antepassados.</p><div class="row"><button class="btn goldbtn" onclick="go('guide')">Começar uma busca</button><button class="btn secondary" style="color:var(--paper);border-color:var(--gold)" onclick="openPerson()">Cadastrar familiar</button></div></div><img id="heroImg" alt="Árvore dourada com retratos nos galhos e raízes em forma de impressão digital"></div><div class="stats"><div class="card stat"><strong id="cntPeople">0</strong><span>Familiares</span></div><div class="card stat"><strong id="cntDocs">0</strong><span>Evidências</span></div><div class="card stat"><strong id="cntConfirmed">0</strong><span>Vínculos comprovados</span></div></div><div class="section"><h2>Comece sua pesquisa</h2><div class="grid"><div class="card"><h3>Minha família</h3><p>Cadastre nomes, datas, lugares e pais conhecidos.</p><button class="btn secondary" onclick="go('people')">Abrir familiares</button></div><div class="card"><h3>Árvore de ascendência</h3><p>Visualize os vínculos e as gerações cadastradas.</p><button class="btn secondary" onclick="go('tree')">Ver árvore</button></div><div class="card"><h3>Acervos históricos</h3><p>Abra outros acervos, como jornais e arquivos públicos.</p><button class="btn secondary" onclick="go('research')">Ver outros sites</button></div></div></div></section>
+<section id="guide" class="page"><h1>Guia de busca</h1><p class="sub">Conte o que você sabe e receba o caminho, começando pelo que é gratuito. Nesta versão: Valente, Conceição do Coité e São Domingos, na Bahia.</p><div class="card" id="gSavedBox" hidden><label for="gSaved">Suas buscas</label><div class="row"><select id="gSaved" style="flex:1;min-width:180px;width:auto"></select><button type="button" class="btn danger small" id="gDelete" hidden>Excluir busca</button></div></div><form class="card fields" id="guideForm" novalidate style="margin-top:14px"><div class="span"><label for="gPerson">Quem você procura?</label><select id="gPerson"></select></div><div class="span"><label for="gName">Nome completo *</label><input id="gName" maxlength="150" autocomplete="off"></div><div><label for="gPlace">Cidade da família *</label><select id="gPlace"></select></div><div><label for="gDeathPlace">Cidade onde faleceu</label><select id="gDeathPlace"></select></div><div><label for="gBirth">Nascimento (data ou ano)</label><input id="gBirth" placeholder="1913 ou cerca de 1913" autocomplete="off"></div><div><label for="gDeath">Falecimento (data ou ano)</label><input id="gDeath" placeholder="1996 ou cerca de 1996" autocomplete="off"></div><div><label for="gFather">Pai</label><input id="gFather" placeholder="Deixe vazio se não souber" autocomplete="off"></div><div><label for="gMother">Mãe</label><input id="gMother" placeholder="Deixe vazio se não souber" autocomplete="off"></div><div class="span"><label for="gSpouse">Marido ou esposa</label><input id="gSpouse" autocomplete="off"></div><div class="span"><button class="btn" type="submit">Montar meu roteiro</button><div class="status error" id="guideError" role="alert"></div></div></form><div class="section" id="guidePlan"></div><div class="section" id="guideFind" hidden><h2>Achou alguma coisa?</h2><p class="sub">Copie o que está no documento e veja se pode ser a pessoa certa.</p><form class="card fields" id="findForm"><div><label for="fRole">O documento é de quem?</label><select id="fRole"><option value="pessoa">Da pessoa que procuro</option><option value="pais">De um casal que pode ser os pais</option></select></div><div><label for="fEvent">Tipo</label><select id="fEvent"><option value="casamento">Casamento</option><option value="batismo">Batismo ou nascimento</option><option value="obito">Óbito</option></select></div><div><label for="fName" id="fNameLabel">Nome, como está no documento *</label><input id="fName" required autocomplete="off"></div><div><label for="fSpouse" id="fSpouseLabel">Cônjuge</label><input id="fSpouse" autocomplete="off"></div><div id="fFatherBox"><label for="fFather">Pai</label><input id="fFather" autocomplete="off"></div><div id="fMotherBox"><label for="fMother">Mãe</label><input id="fMother" autocomplete="off"></div><div><label for="fYear">Ano do documento</label><input id="fYear" inputmode="numeric" pattern="\d{4}" title="Quatro números, como 1900" autocomplete="off"></div><div><label for="fSource">Endereço ou referência</label><input id="fSource" placeholder="Link da página, livro, número" autocomplete="off"></div><div class="span"><button class="btn" type="submit">Conferir</button></div></form><div class="card" id="findResult" role="status" style="margin-top:14px" hidden></div></div></section>
+<section id="people" class="page"><div class="row between"><div><h1>Familiares</h1><p class="sub">Mantenha os registros e vínculos documentados.</p></div><div class="row"><button class="btn secondary" onclick="openExport()">Enviar ficha para um parente</button><button class="btn" onclick="openPerson()">+ Novo familiar</button></div></div><input class="searchbar" id="filter" type="search" placeholder="Buscar nome ou cidade" aria-label="Buscar familiares"><div class="list" id="peopleList"></div></section>
+<section id="tree" class="page"><h1>Minha árvore</h1><p class="sub">Selecione a pessoa de referência e acompanhe seus antepassados cadastrados.</p><div class="card"><div class="fields"><div><label for="root">Pessoa de referência</label><select id="root"></select></div><div><label for="depth">Gerações de ascendência</label><select id="depth"><option>2</option><option selected>3</option><option>4</option><option>5</option></select></div></div><div class="row" style="margin-top:14px"><button type="button" class="btn goldbtn" id="expBtn" aria-expanded="false" aria-controls="expBox" onclick="toggleExport()">Exportar esta árvore</button></div><div class="childbox" id="expBox" hidden><h3 id="expTitle"></h3><label for="expWho">Quem vai no arquivo?</label><select id="expWho"><option value="antepassados">Só a pessoa e seus antepassados</option><option value="sangue">Antepassados, irmãos, tios, primos, filhos e netos</option></select><p class="muted" id="expList" role="status" style="overflow-wrap:anywhere"></p><div class="row"><button type="button" class="btn" onclick="exportTree('docx')">Word (.docx)</button><button type="button" class="btn secondary" onclick="exportTree('pdf')">PDF</button><button type="button" class="btn secondary" onclick="exportTree('csv')">Planilha (.csv)</button></div><p class="muted">Marido, esposa e a família deles não vão, nem suas anotações. Para mandar só um lado da família, escolha seu pai ou sua mãe em "Pessoa de referência". O Word pode ser preenchido pelo parente e lido de volta em Fichas.</p></div><div class="section tree-wrap" id="treeView"></div><div class="kin" id="kin"></div><form id="childForm" class="childbox" autocomplete="off" hidden><h3 id="childTitle"></h3><div class="fields"><div id="childRoleBox"><label for="childRole" id="childRoleLabel"></label><select id="childRole"><option value="">Selecione</option><option value="mother">Mãe</option><option value="father">Pai</option></select></div><div id="childOtherBox"><label for="childOther" id="childOtherLabel"></label><select id="childOther"></select></div><div class="span"><label for="childName">Nome do filho ou da filha</label><div class="row"><input id="childName" maxlength="150" style="flex:1;min-width:200px;width:auto" placeholder="Digite o nome e aperte Enter"><button class="btn" type="submit">Adicionar</button></div><div class="status" id="childStatus" role="status"></div></div></div></form><div class="muted">Na árvore, toque em uma pessoa para editar ou em um cartão pontilhado para adicionar o pai ou a mãe. A borda indica a situação do vínculo: contorno todo verde, reconhecido oficialmente; só a lateral verde, confirmado; amarela, provável; azul, em investigação. Abaixo dela, toque em um irmão, filho ou neto para ver a árvore dele.</div></div></section>
+<section id="sheets" class="page"><h1>Fichas da família</h1><p class="sub">Mande uma ficha para um parente preencher e traga as respostas de volta para o sistema.</p><div class="card"><h2>1. Enviar</h2><p>A ficha sai de <b>Minha árvore</b>, só com a família da pessoa que você escolher lá.</p><div class="row"><button class="btn" onclick="openExport()">Exportar em Minha árvore</button><button class="btn secondary" onclick="exportBlank('docx')">Ficha em branco (Word)</button><button class="btn secondary" onclick="exportBlank('pdf')">Ficha em branco (PDF)</button></div></div><div class="card" style="margin-top:14px"><h2>2. Receber a ficha preenchida</h2><p>Salve no aparelho o Word que o parente devolveu e escolha o arquivo aqui. Você confere tudo antes de guardar.</p><label for="sheetFile">Ficha devolvida (.docx)</label><input type="file" id="sheetFile" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document"><div class="status" id="sheetStatus" role="status"></div></div><div class="card" id="sheetReview" style="margin-top:14px" hidden></div></section>
+<section id="research" class="page"><h1>Outros sites de pesquisa</h1><p class="sub">Prepare a consulta e abra a fonte oficial. Os registros encontrados devem ser conferidos na origem.</p><form class="card fields" id="searchForm"><div><label for="searchPerson">Familiar cadastrado</label><select id="searchPerson"></select></div><div><label for="term">Nome completo</label><input id="term" required placeholder="Nome do antepassado"></div><div><label for="place">Lugar</label><input id="place" placeholder="Cidade, estado ou país"></div><div><label for="year">Ano aproximado</label><input id="year" inputmode="numeric" placeholder="Ex.: 1890"></div><div class="span row"><button class="btn" type="submit">Preparar pesquisa</button><button class="btn secondary" type="button" onclick="copyQuery()">Copiar consulta</button></div></form><div id="queryView" class="notice" hidden></div><div class="section sources" id="sources"></div><div class="notice">O aplicativo não pesquisa sozinho nestes sites: os links abrem os acervos e a pesquisa é feita lá. Para saber por onde começar, use o Guia de busca. Alguns acervos exigem conta ou autorização.</div></section>
+<section id="documents" class="page"><div class="row between"><div><h1>Documentos e evidências</h1><p class="sub">Registre transcrições e referências de certidões, assentos, jornais e fotografias. Os arquivos em si ainda não são anexados.</p></div><button class="btn" onclick="openDoc()">+ Nova evidência</button></div><div class="list" id="docList"></div></section>
+<section id="settings" class="page"><h1>Dados e privacidade</h1><p class="sub">Os registros são armazenados localmente neste dispositivo.</p><div class="grid"><div class="card"><h3>Backup JSON</h3><p>Exporte todos os registros para guardar ou transferir entre a web e o Android.</p><button class="btn" onclick="exportData()">Exportar backup</button><p class="muted" id="lastBackup"></p></div><div class="card"><h3>Exportar GEDCOM</h3><p>Leve a árvore para outros programas de genealogia. Confira os sobrenomes: o último nome é tratado como sobrenome.</p><button class="btn secondary" onclick="exportGedcom()">Exportar .ged</button></div><div class="card"><h3>Planilha completa</h3><p>Todas as pessoas cadastradas e suas anotações, para seu próprio uso no Excel.</p><button class="btn secondary" onclick="exportCsv()">Exportar .csv</button></div><div class="card"><h3>Restaurar backup</h3><p>Selecione um arquivo exportado pelo AncestrIA.</p><input type="file" id="importFile" aria-label="Arquivo de backup" accept=".json,application/json"><button class="btn secondary" style="margin-top:10px" onclick="importData()">Restaurar</button></div><div class="card"><h3>Privacidade</h3><p>Os registros não são enviados a nenhum servidor e não são criptografados. Evite pesquisar dados de pessoas vivas sem autorização.</p><button class="btn danger" onclick="clearData()">Apagar dados locais</button></div></div><p class="footer">Atenção: limpar os dados do navegador ou desinstalar o aplicativo pode remover registros. Faça backups frequentes.</p><div class="status" id="settingsStatus" role="status"></div></section>
+</main><dialog class="dialog" id="personDialog" aria-labelledby="personTitle"><form id="personForm"><div class="row between"><h2 id="personTitle">Novo familiar</h2><button type="button" class="btn secondary small" data-close>Fechar</button></div><input type="hidden" id="personId"><div class="fields"><div class="span"><label for="name">Nome completo *</label><input id="name" required maxlength="150"></div><div><label for="birth">Nascimento (data ou ano)</label><input id="birth" autocomplete="off" placeholder="12/08/1890, 1890 ou cerca de 1890"></div><div><label for="death">Falecimento (data ou ano)</label><input id="death" autocomplete="off" placeholder="Data, ano ou antes de 1950"></div><div class="span"><label for="city">Localidade</label><input id="city"></div><div><label for="fatherName">Pai</label><input id="fatherName" maxlength="150" autocomplete="off" placeholder="Digite o nome, se souber"><input type="hidden" id="father"><div class="chips" id="fatherPick"></div><div class="muted" id="fatherInfo" role="status"></div><div id="fatherStatusBox" hidden style="margin-top:10px"><label for="fatherStatus">Situação do vínculo com o pai</label><select id="fatherStatus"><option value="investigacao">Em investigação</option><option value="possivel">Provável</option><option value="confirmado">Confirmado pelo usuário</option><option value="oficial">Reconhecido oficialmente</option></select></div></div><div><label for="motherName">Mãe</label><input id="motherName" maxlength="150" autocomplete="off" placeholder="Digite o nome, se souber"><input type="hidden" id="mother"><div class="chips" id="motherPick"></div><div class="muted" id="motherInfo" role="status"></div><div id="motherStatusBox" hidden style="margin-top:10px"><label for="motherStatus">Situação do vínculo com a mãe</label><select id="motherStatus"><option value="investigacao">Em investigação</option><option value="possivel">Provável</option><option value="confirmado">Confirmado pelo usuário</option><option value="oficial">Reconhecido oficialmente</option></select></div></div><div class="span"><label for="notes">Anotações e referências</label><textarea id="notes"></textarea></div><div class="span row"><button type="submit" class="btn" id="savePerson">Salvar familiar</button></div><div class="span childbox" style="margin-bottom:0"><b>Filhos</b><div class="muted" id="kidsInfo" style="margin:5px 0 10px"></div><button class="btn secondary" id="saveKids" type="submit">+ Salvar e adicionar filhos</button></div><div class="span status" id="formStatus" role="alert"></div></div></form></dialog>
+<dialog class="dialog" id="docDialog" aria-labelledby="docHeading"><form id="docForm"><div class="row between"><h2 id="docHeading">Registrar evidência</h2><button class="btn secondary small" type="button" data-close>Fechar</button></div><input type="hidden" id="docId"><div class="fields"><div class="span"><label for="docTitle">Título *</label><input id="docTitle" required></div><div><label for="docPerson">Familiar relacionado</label><select id="docPerson"></select></div><div><label for="docType">Tipo</label><select id="docType"><option>Certidão</option><option>Registro paroquial</option><option>Jornal</option><option>Foto</option><option>Outro</option></select></div><div class="span"><label for="docSource">Fonte, URL ou referência *</label><input id="docSource" required placeholder="Ex.: Paróquia X, Batismos, livro 3, fl. 27v, termo 112; consulta em 10/01/2026"></div><div class="span"><label for="docText">Transcrição / observações</label><textarea id="docText"></textarea></div><div class="span"><button class="btn secondary" type="button" onclick="reviewText()">Revisar texto</button><div id="reviewResult" class="status" role="status"></div></div><div class="span"><button class="btn" type="submit">Salvar evidência</button></div></div></form></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+<script>
+'use strict';
+/* nucleo:inicio — regras sem acesso à tela, testadas por tests/nucleo.test.mjs */
+const VERSION=2,STATUS={investigacao:'Em investigação',possivel:'Provável',confirmado:'Confirmado pelo usuário',oficial:'Reconhecido oficialmente'};
+/* Situações que exigem evidência registrada. "oficial": certidão, adoção ou decisão judicial. */
+const PROVEN=['confirmado','oficial'];
+const DOC_TYPES=['Certidão','Registro paroquial','Jornal','Foto','Outro'];
+const blank=()=>({version:VERSION,root:'',people:[],docs:[],guides:[]});
+const clone=x=>JSON.parse(JSON.stringify(x));
+const fold=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const MONTHS=['janeiro','fevereiro','marco','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'];
+const OLD_MONTHS={'7bro':9,'8bro':10,'9bro':11,'10bro':12,'xbro':12};
+const monthOf=w=>OLD_MONTHS[w]||MONTHS.indexOf(w)+1;
+const daysIn=(y,m)=>m===2?((y%4===0&&y%100!==0)||y%400===0?29:28):[4,6,9,11].includes(m)?30:31;
+const validDate=(y,m,d)=>m>=1&&m<=12&&d>=1&&d<=daysIn(y,m);
+
+/* Lê "1890", "03/1890", "12/08/1890", "1890-08-12", "12 de agosto de 1890", com "cerca de", "antes de" ou "depois de".
+   Devolve null se vazio; kind 'text' se não reconhecido; kind 'invalid' se a data não existe no calendário. */
+function parseDate(raw){
+  let s=fold(raw).trim();if(!s)return null;
+  let mod='';const pre=s.match(/^(cerca de|por volta de|aprox(?:\.|imadamente)?|ca?\.|ca?(?=\s)|~|antes de|depois de|apos)\s*/);
+  if(pre){s=s.slice(pre[0].length);mod=pre[1]==='antes de'?'BEF':/^(depois|apos)/.test(pre[1])?'AFT':'ABT'}
+  let m,y,mo=0,d=0;
+  if(m=s.match(/^(\d{4})$/))y=+m[1];
+  else if(m=s.match(/^(\d{1,2})[\/.\-](\d{4})$/)){mo=+m[1];y=+m[2]}
+  else if(m=s.match(/^(\d{1,2})[\/.\-](\d{1,2})[\/.\-](\d{4})$/)){d=+m[1];mo=+m[2];y=+m[3]}
+  else if(m=s.match(/^(\d{4})-(\d{1,2})-(\d{1,2})$/)){y=+m[1];mo=+m[2];d=+m[3]}
+  else if((m=s.match(/^(?:(\d{1,2})[oº°]?\s+(?:de\s+)?)?([a-z0-9]+)\s+(?:de\s+)?(\d{4})$/))&&monthOf(m[2])){d=+(m[1]||0);mo=monthOf(m[2]);y=+m[3];if(m[1]&&!d)return{kind:'invalid'}}
+  else return{kind:'text'};
+  if((/[\/.\-]/.test(s)&&!mo)||(mo&&!validDate(y,mo,d||1))||(/^\d+[\/.\-]\d+[\/.\-]\d+$/.test(s)&&!d))return{kind:'invalid'};
+  return{kind:'date',y,m:mo,d,mod};
+}
+/* Máscara: 22051980 vira 22/05/1980. Até 4 números fica como está, porque pode ser só o ano; textos como "cerca de 1890" não mudam. */
+function maskDate(v,deleting=false){
+  if(deleting&&/^\d{2}\/\d{2}\/$/.test(v))return v.replace(/\D/g,'');
+  if(!/^\d{5,}$/.test(v)&&!/^\d{2}\/\d{2}\/\d+$/.test(v))return v;
+  const n=v.replace(/\D/g,'').slice(0,8);return n.length<5?v:n.slice(0,2)+'/'+n.slice(2,4)+'/'+n.slice(4);
+}
+/* Ao sair do campo, 051980 é entendido como 05/1980. */
+const settleDate=v=>{const m=v.match(/^(\d{2})\/(\d{2})\/(\d{2})$/);return m&&+m[1]>=1&&+m[1]<=12&&/^(1[5-9]|20)$/.test(m[2])?m[1]+'/'+m[2]+m[3]:v};
+/* Compara só até a precisão comum: 1890 e 12/08/1890 não são contraditórios. */
+function isAfter(a,b){if(a.y!==b.y)return a.y>b.y;if(!a.m||!b.m)return false;if(a.m!==b.m)return a.m>b.m;return !!(a.d&&b.d&&a.d>b.d)}
+const asDate=s=>{const p=parseDate(s);return p&&p.kind==='date'?p:null};
+
+/* Erros impedem salvar; avisos pedem conferência, porque registros antigos são imprecisos. */
+function checkPerson(p,people,now=new Date()){
+  const errors=[],warnings=[],by=new Map(people.map(x=>[x.id,x]));
+  const birth=asDate(p.birth),death=asDate(p.death);
+  for(const [f,label] of [['birth','nascimento'],['death','falecimento']]){
+    const v=parseDate(p[f]);
+    if(v?.kind==='invalid')errors.push('A data de '+label+' não existe no calendário.');
+    else if(v?.kind==='text')warnings.push('Data de '+label+' não reconhecida; não será usada nas conferências.');
+    else if(v&&v.mod!=='BEF'&&isAfter(v,{y:now.getFullYear(),m:now.getMonth()+1,d:now.getDate()}))warnings.push('Data de '+label+' no futuro.');
+  }
+  const contra=(a,b)=>isAfter(a,b)&&a.mod!=='BEF'&&b.mod!=='AFT';
+  if(birth&&death){if(contra(birth,death))warnings.push('Nascimento posterior ao falecimento.');else if(death.y-birth.y>115)warnings.push('Vida superior a 115 anos.')}
+  const pair=(parent,child,role)=>{
+    const b=asDate(parent.birth),d=asDate(parent.death),c=asDate(child.birth);if(!c)return;
+    const who=(role==='mother'?'Mãe ':'Pai ')+'('+parent.name+') e filho(a) ('+child.name+'): ';
+    if(b&&!b.mod&&!c.mod){const age=c.y-b.y,max=role==='mother'?55:80;
+      if(age<12)warnings.push(who+(age<0?'nascimento anterior ao do pai ou da mãe.':'diferença de apenas '+age+' anos.'));
+      else if(age>max)warnings.push(who+'diferença de '+age+' anos.')}
+    if(d&&d.mod!=='AFT'&&c.mod!=='BEF'&&(role==='mother'?isAfter(c,d):c.y-d.y>1))warnings.push(who+'nascimento posterior ao falecimento.');
+  };
+  for(const role of ['father','mother']){const x=by.get(p[role]);if(x&&x.id!==p.id)pair(x,p,role);people.forEach(c=>{if(c.id!==p.id&&c[role]===p.id)pair(p,c,role)})}
+  return{errors,warnings};
+}
+function hasCycle(people){const map=new Map(people.map(p=>[p.id,p])),done=new Set(),vis=new Set();function dfs(id){if(!id||done.has(id))return false;if(vis.has(id))return true;const x=map.get(id);if(!x)return false;vis.add(id);if(dfs(x.father)||dfs(x.mother))return true;vis.delete(id);done.add(id);return false}return people.some(p=>dfs(p.id))}
+/* Descendentes por geração (filhos, netos...). Quem descende por dois caminhos conta uma vez só. */
+function descendants(people,id){
+  const seen=new Set([id]),levels=[];let cur=[id];
+  while(cur.length){const next=people.filter(p=>!seen.has(p.id)&&(cur.includes(p.father)||cur.includes(p.mother)));next.forEach(p=>seen.add(p.id));if(next.length)levels.push(next);cur=next.map(p=>p.id)}
+  return levels;
+}
+/* 'father' ou 'mother' conforme os filhos já ligados; vazio se ainda não dá para saber. */
+const parentRole=(people,id)=>people.some(p=>p.mother===id)?'mother':people.some(p=>p.father===id)?'father':'';
+/* Pessoas com quem já tem filhos cadastrados. */
+const partners=(people,id)=>[...new Set(people.map(p=>p.father===id?p.mother:p.mother===id?p.father:'').filter(Boolean))];
+const hasEvidence=(data,p)=>!!p.notes||data.docs.some(d=>d.person===p.id);
+/* Mantém a coerência depois de qualquer mudança; devolve os nomes cujo vínculo deixou de estar confirmado. */
+function reconcile(data){
+  const ids=new Set(data.people.map(p=>p.id)),down=[];
+  for(const p of data.people){
+    for(const r of ['father','mother']){if(!ids.has(p[r]))p[r]='';if(!p[r])p[r+'Status']='';else if(!p[r+'Status'])p[r+'Status']='investigacao'}
+    if(!hasEvidence(data,p)){let hit=false;for(const r of ['fatherStatus','motherStatus'])if(PROVEN.includes(p[r])){p[r]='possivel';hit=true}if(hit)down.push(p.name)}
+  }
+  data.docs.forEach(d=>{if(!ids.has(d.person))d.person=''});
+  (data.guides||=[]).forEach(g=>{if(!ids.has(g.person))g.person=''});
+  if(!ids.has(data.root))data.root=data.people[0]?.id||'';
+  return down;
+}
+function removePerson(data,id){data.people=data.people.filter(p=>p.id!==id);return reconcile(data)}
+function upsert(list,item){const i=list.findIndex(x=>x.id===item.id);if(i<0)list.push(item);else list[i]=item}
+
+/* Aceita backups v1 e v2; devolve dados limpos (só campos conhecidos) ou lança erro. */
+function normalize(x){
+  const bad=()=>{throw Error('Formato inválido')},str=v=>typeof v==='string'?v:bad();
+  if(!x||![1,2].includes(x.version)||!Array.isArray(x.people)||!Array.isArray(x.docs))bad();
+  const out=blank();
+  out.people=x.people.map(p=>{if(!p)bad();const o={};for(const k of ['id','name','birth','death','city','father','mother','notes'])o[k]=str(p[k]);
+    for(const r of ['father','mother']){const s=x.version===1?str(p.certainty):str(p[r+'Status']);if(s&&!Object.hasOwn(STATUS,s))bad();if(p[r]&&!s)bad();o[r+'Status']=o[r]?s:''}return o});
+  out.docs=x.docs.map(d=>{if(!d)bad();const o={};for(const k of ['id','title','person','type','source','text'])o[k]=str(d[k]);if(!DOC_TYPES.includes(o.type))o.type='Outro';return o});
+  /* Buscas do guia (a partir da v0.3.0): opcionais; versões anteriores apenas as ignoram. */
+  if(x.guides!==undefined&&!Array.isArray(x.guides))bad();
+  out.guides=(x.guides||[]).map(g=>{if(!g)bad();const o={};for(const k of ['id','person','name','father','mother','spouse','birth','death','place','deathPlace'])o[k]=str(g[k]);if(!o.id||!o.name||!Array.isArray(g.done))bad();for(const k of ['place','deathPlace'])if(o[k]&&!Object.hasOwn(PLACES,o[k]))o[k]='outra';o.done=g.done.map(str);return o});
+  if(new Set(out.guides.map(g=>g.id)).size!==out.guides.length)bad();
+  const ids=new Set(out.people.map(p=>p.id)),ok=v=>!v||ids.has(v);
+  if(ids.size!==out.people.length||new Set(out.docs.map(d=>d.id)).size!==out.docs.length)bad();
+  if(!out.people.every(p=>p.id&&p.name&&ok(p.father)&&ok(p.mother)&&(!p.father||p.father!==p.mother)))bad();
+  if(!out.docs.every(d=>d.id&&d.title&&d.source&&ok(d.person))||hasCycle(out.people))bad();
+  out.root=x.version===2&&ids.has(x.root)?x.root:'';reconcile(out);return out;
+}
+
+const NUM={um:1,uma:1,primeiro:1,dois:2,duas:2,tres:3,quatro:4,cinco:5,seis:6,sete:7,oito:8,nove:9,dez:10,onze:11,doze:12,treze:13,quatorze:14,catorze:14,quinze:15,dezesseis:16,dezasseis:16,dezessete:17,dezassete:17,dezoito:18,dezenove:19,dezanove:19,vinte:20,trinta:30,quarenta:40,cinquenta:50,cincoenta:50,sessenta:60,setenta:70,oitenta:80,noventa:90,cem:100,cento:100,duzentos:200,trezentos:300,quatrocentos:400,quinhentos:500,seiscentos:600,setecentos:700,oitocentos:800,novecentos:900};
+function wordsToNumber(ws){let total=0,cur=0,any=false;for(const w of ws){if(w==='e')continue;if(w==='mil'){total+=(cur||1)*1000;cur=0;any=true}else if(Object.hasOwn(NUM,w)){cur+=NUM[w];any=true}else return NaN}return any?total+cur:NaN}
+/* Procura datas em transcrições, inclusive por extenso ("aos doze de março de mil oitocentos e noventa"). */
+function findDates(text){
+  const dates=new Set(),invalid=new Set(),years=new Set(),pad=n=>String(n).padStart(2,'0');
+  const add=(d,m,y,raw)=>validDate(y,m,d)?(dates.add(pad(d)+'/'+pad(m)+'/'+y),years.add(y)):invalid.add(raw);
+  for(const m of text.matchAll(/(?<!\d)(\d{1,2})[\/.\-](\d{1,2})[\/.\-](\d{4})(?!\d)/g))add(+m[1],+m[2],+m[3],m[0]);
+  const w=fold(text).match(/[a-z0-9]+/g)||[],isNum=x=>x==='e'||x==='mil'||Object.hasOwn(NUM,x);
+  w.forEach((t,i)=>{
+    const mo=monthOf(t);if(!mo)return;
+    let a=i-1;while(a>=0&&['de','do','mes','mez'].includes(w[a]))a--;
+    let day=NaN;if(/^\d{1,2}o?$/.test(w[a]||''))day=parseInt(w[a]);else{const p=[];while(a>=0&&isNum(w[a])&&p.length<3)p.unshift(w[a--]);while(p[0]==='e')p.shift();if(p.length)day=wordsToNumber(p)}
+    let b=i+1;while(['de','do','ano'].includes(w[b]))b++;
+    let year=NaN;if(/^\d{4}$/.test(w[b]||''))year=+w[b];else{const p=[];while(b<w.length&&isNum(w[b])&&p.length<9)p.push(w[b++]);if(p.includes('mil'))year=wordsToNumber(p)}
+    if(year>=1500&&year<2100){if(day)add(day,mo,year,day+' de '+MONTHS[mo-1]+' de '+year);else years.add(year)}
+  });
+  for(const m of text.matchAll(/(?<![\d\/.\-])(1[5-9]\d{2}|20\d{2})(?!\d)/g))years.add(+m[1]);
+  return{dates:[...dates],years:[...years].sort((a,b)=>a-b),invalid:[...invalid]};
+}
+
+/* GEDCOM 5.5.1: formato de troca aceito pelos principais programas de genealogia. */
+function toGedcom(data,now=new Date()){
+  const out=[],MON=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+  const clean=s=>String(s).replace(/@/g,'@@');
+  const put=(lv,tag,val='')=>{
+    String(val).split(/\r\n?|\n/).forEach((ln,i)=>{
+      const parts=[];let rest=[...clean(ln)];
+      while(rest.length>180){let n=180;while(n>1&&(/\s/.test(rest[n-1])||/\s/.test(rest[n])||rest[n]==='@'||rest[n-1]==='@'))n--;if(n===1)n=180;parts.push(rest.splice(0,n).join(''))}
+      parts.push(rest.join(''));
+      parts.forEach((x,j)=>out.push(((i||j)?(lv+1)+' '+(j?'CONC':'CONT'):lv+' '+tag)+(x?' '+x:'')));
+    });
+  };
+  const line=s=>String(s).replace(/\s+/g,' ').trim();
+  const gdate=raw=>{const p=parseDate(raw);if(p?.kind!=='date')return '('+line(raw).replace(/[()]/g,'')+')';return[p.mod,p.d||'',p.m?MON[p.m-1]:'',String(p.y).padStart(4,'0')].filter(Boolean).join(' ')};
+  const I=new Map(data.people.map((p,i)=>[p.id,'@I'+(i+1)+'@'])),fams=new Map();
+  data.people.forEach(p=>{if(p.father||p.mother){const k=p.father+'|'+p.mother;if(!fams.has(k))fams.set(k,{id:'@F'+(fams.size+1)+'@',f:p.father,m:p.mother,ch:[]});fams.get(k).ch.push(p.id)}});
+  const dads=new Set(data.people.map(p=>p.father)),mums=new Set(data.people.map(p=>p.mother));
+  out.push('0 HEAD','1 SOUR ANCESTRIA','2 VERS 0.5.1','2 NAME AncestrIA','1 DATE '+now.getDate()+' '+MON[now.getMonth()]+' '+now.getFullYear(),'1 SUBM @U1@','1 GEDC','2 VERS 5.5.1','2 FORM LINEAGE-LINKED','1 CHAR UTF-8','0 @U1@ SUBM','1 NAME Usuário do AncestrIA');
+  data.people.forEach(p=>{
+    out.push('0 '+I.get(p.id)+' INDI');
+    const w=line(p.name).replace(/\//g,' ').split(/\s+/).filter(Boolean);let suf='';
+    if(w.length>2&&/^(filho|neto|junior|jr\.?|sobrinho|bisneto)$/.test(fold(w[w.length-1])))suf=w.pop();
+    const sur=w.length>1?w.pop():'';put(1,'NAME',[w.join(' '),sur?'/'+sur+'/':'',suf].filter(Boolean).join(' '));
+    if(dads.has(p.id)!==mums.has(p.id))put(1,'SEX',dads.has(p.id)?'M':'F');
+    if(p.birth){out.push('1 BIRT');put(2,'DATE',gdate(p.birth))}
+    if(p.death){out.push('1 DEAT');put(2,'DATE',gdate(p.death))}
+    if(p.city){out.push('1 RESI');put(2,'PLAC',line(p.city))}
+    if(p.father||p.mother)out.push('1 FAMC '+fams.get(p.father+'|'+p.mother).id);
+    fams.forEach(f=>{if(f.f===p.id||f.m===p.id)out.push('1 FAMS '+f.id)});
+    const st=['father','mother'].filter(r=>p[r]).map(r=>(r==='father'?'pai: ':'mãe: ')+STATUS[p[r+'Status']]).join('; ');if(st)put(1,'NOTE','Situação do vínculo — '+st);
+    if(p.notes)put(1,'NOTE',p.notes);
+    data.docs.forEach((d,i)=>{if(d.person===p.id)out.push('1 SOUR @S'+(i+1)+'@')});
+  });
+  fams.forEach(f=>{out.push('0 '+f.id+' FAM');if(f.f)out.push('1 HUSB '+I.get(f.f));if(f.m)out.push('1 WIFE '+I.get(f.m));f.ch.forEach(c=>out.push('1 CHIL '+I.get(c)))});
+  data.docs.forEach((d,i)=>{out.push('0 @S'+(i+1)+'@ SOUR');put(1,'TITL',d.title);put(1,'PUBL',d.source);if(d.text)put(1,'TEXT',d.text);put(1,'NOTE','Tipo: '+d.type)});
+  out.push('0 TRLR');return '\ufeff'+out.join('\r\n')+'\r\n';
+}
+/* ===== Guia de busca =====
+   Livros conferidos no FamilySearch em 25/12/2026. "rolo" é o Número do grupo de imagens (DGS) pedido na busca do site.
+   Valente e São Domingos não tinham nenhum livro on-line; antes de 1958 a região era de Conceição do Coité.
+   Datas dos municípios: IBGE, Formação Administrativa. Para incluir outra região, acrescente aqui livros, lugares e cartórios. */
+const BOOKS_CHECKED='25/12/2026';
+const BOOKS=[['batismo',1855,1883,'004644966',2],['batismo',1858,1859,'004644966',3],['batismo',1861,1876,'004644966',4],['batismo',1883,1894,'004644966',5],['batismo',1893,1894,'004644967',1],['batismo',1895,1902,'004644967',2],
+  ['casamento',1856,1891,'004644967',3],['casamento',1891,1898,'004644967',4],['casamento',1898,1916,'004644967',5],
+  ['obito',1856,1891,'004644967',6],['obito',1881,1891,'004644968',1],['obito',1886,1896,'004644966',1]].map(([type,from,to,roll,item])=>({type,from,to,roll,item}));
+const PLACES={valente:'Valente',coite:'Conceição do Coité',saodomingos:'São Domingos',outra:'Outra cidade'};
+const EVENTS={batismo:'Batismo',casamento:'Casamento',obito:'Óbito'};
+const CIVIL_START=1889;
+const placeKey=s=>{const t=fold(s);return /\bcoite\b/.test(t)?'coite':/\bvalente\b/.test(t)?'valente':/\bsao domingos\b/.test(t)?'saodomingos':t.trim()?'outra':''};
+
+/* Cartórios a consultar, do mais provável para o menos, conforme o ano do fato. */
+function registries(place,year){
+  if(place==='coite')return['Conceição do Coité'];
+  if(place==='valente')return year>=1958?['Valente']:['Valente','Conceição do Coité'];
+  if(place==='saodomingos')return year>=1990?['São Domingos','Valente']:year>=1958?['Valente','São Domingos']:year?['Valente','Conceição do Coité']:['São Domingos','Valente','Conceição do Coité'];
+  return[];
+}
+function placeHistory(place,year){
+  if(place==='valente'&&!(year>=1958))return 'Valente só virou município em 1958. Antes disso pertencia a Conceição do Coité, por isso a busca inclui os livros de Coité.';
+  if(place==='saodomingos'&&!(year>=1990))return 'São Domingos só virou município em 1989, separado de Valente, que até 1958 pertencia a Conceição do Coité. Por isso a busca inclui essas cidades.';
+  if(place==='coite'&&!(year>=1890))return 'Conceição do Coité pertenceu a Riachão do Jacuípe até 1890. No site, parte dos livros aparece com os dois nomes.';
+  return '';
+}
+
+/* Grafias que se alternam nos livros antigos. A primeira de cada grupo é a atual. */
+const SPELLINGS=['batista baptista','inacio ignacio','inacia ignacia','luis luiz','sousa souza','teresa thereza','felipe phelippe','filipe philippe','felipa phelippa','vitoriano victoriano','vitor victor','vitoria victoria','manuel manoel','ana anna','joana joanna','rita ritta','josefa josepha','jesuina jezuina','isabel izabel','ines ignez','estevao estevam','matias mathias','melo mello','lopes lopez','goncalves gonsalves','marques marquez','queiros queiroz','brito britto','barreto barretto','mota motta','matos mattos','airton ayrton','ivete yvete','didia dydia','tomas thomaz','teodoro theodoro','teofilo theophilo','catarina catharina','cristina christina','cipriano cypriano','lidia lydia','silvio sylvio','rosa roza','jose joze','argemiro argimiro','emidio emygdio','joaquim joaquin','benedito benedicto','benedita benedicta','otavio octavio','delfina delphina','afonso affonso','barbosa barboza','cardoso cardozo','rosalina rozalina','elias helias','henrique enrique','izidro isidro'].map(g=>g.split(' '));
+/* Trocas raras: entram sozinhas, no fim da lista, e nunca somadas a outras. */
+const RARE=new Set(['jose','lopes','goncalves','marques','argemiro','rosa','joaquim','queiros','elias','henrique']);
+const ACCENTED={batista:'Batista',inacio:'Inácio',inacia:'Inácia',luis:'Luís',vitoria:'Vitória',estevao:'Estevão',goncalves:'Gonçalves',queiros:'Queirós',tomas:'Tomás',teofilo:'Teófilo',lidia:'Lídia',silvio:'Sílvio',antonio:'Antônio',jose:'José',emidio:'Emídio',otavio:'Otávio',ines:'Inês'};
+const PARTICLES=new Set(['de','da','do','das','dos','e',"d'"]);
+const words=s=>String(s??'').trim().split(/\s+/).filter(Boolean);
+const cap=w=>w[0].toUpperCase()+w.slice(1);
+const spellGroup=w=>SPELLINGS.find(g=>g.includes(fold(w)));
+const canon=w=>spellGroup(w)?.[0]??fold(w);
+const otherSpellings=w=>{const g=spellGroup(w);return g?g.filter(x=>x!==fold(w)).map(x=>ACCENTED[x]||cap(x)):[]};
+
+/* "José Batista Lima" → também "José Baptista Lima", "José Lima"... sem repetir. */
+function nameVariants(name,max=6){
+  const w=words(name);if(!w.length)return[];
+  const out=[w.join(' ')],all=w.map(x=>RARE.has(canon(x))?x:otherSpellings(x)[0]||x);
+  out.push(all.join(' '));
+  const main=w.filter(x=>!PARTICLES.has(fold(x)));
+  if(main.length>2)out.push(main[0]+' '+main[main.length-1]);
+  const order=[...w.keys()].sort((i,j)=>RARE.has(canon(w[i]))-RARE.has(canon(w[j])));
+  order.forEach(i=>otherSpellings(w[i]).forEach(o=>out.push(w.map((y,j)=>j===i?o:y).join(' '))));
+  const seen=new Set();return out.filter(x=>{const k=fold(x);return seen.has(k)?false:seen.add(k)}).slice(0,max);
+}
+/* Só os sobrenomes: serve quando os pais são desconhecidos. */
+function surnameVariants(name){
+  const w=words(name);if(w.length<2)return[];
+  const tail=w.slice(w.length>2?-2:-1);while(tail.length&&PARTICLES.has(fold(tail[0])))tail.shift();
+  return nameVariants(tail.join(' '),4).filter(v=>words(v).length===tail.length);
+}
+
+/* Intervalo de anos possível para uma data digitada. */
+function yearRange(raw){const p=asDate(raw);if(!p)return null;const y=p.y;return p.mod==='ABT'?[y-5,y+5]:p.mod==='BEF'?[y-40,y]:p.mod==='AFT'?[y,y+40]:[y,y]}
+const booksFor=(type,range)=>range?BOOKS.filter(b=>b.type===type&&b.from<=range[1]&&b.to>=range[0]):[];
+/* Faixas largas de propósito: é melhor olhar um livro a mais do que pular o certo. */
+function windows(q){
+  const b=yearRange(q.birth),d=yearRange(q.death);
+  return{batismo:b?[b[0],b[1]+7]:null,pais:b?[b[0]-30,b[1]+2]:null,
+    casamento:b?[b[0]+14,Math.min(b[1]+60,d?d[1]:9999)]:d?[d[0]-70,d[1]]:null,
+    obito:d?[d[0],d[1]+1]:b?[b[0],b[1]+100]:null};
+}
+const span=r=>r[0]===r[1]?String(r[0]):r[0]+' a '+r[1];
+
+/* Monta o roteiro: do que é grátis e provável para o que depende de pedido. */
+function searchPlan(q){
+  const w=windows(q),b=yearRange(q.birth),d=yearRange(q.death),region=['valente','coite','saodomingos'].includes(q.place)||['valente','coite','saodomingos'].includes(q.deathPlace);
+  const steps=[],missing=[],notes=[];
+  if(!q.father&&!q.mother)missing.push('os nomes dos pais');else if(!q.father)missing.push('o nome do pai');else if(!q.mother)missing.push('o nome da mãe');
+  if(!b)missing.push('o ano de nascimento, mesmo aproximado');if(!q.spouse)missing.push('com quem se casou');if(!d)missing.push('o ano em que faleceu');
+  steps.push({id:'casa',kind:'casa',title:'Pergunte em casa',text:'Certidões antigas, documentos, papéis do INSS, escrituras e santinhos de missa costumam trazer o que falta.',ask:missing});
+  const online=(id,title,type,range,names,text,weak=false)=>{const books=booksFor(type,range);if(books.length&&names.length)steps.push({id,kind:'livros',title,type,range,names,books,text,weak})};
+  if(region){
+    online('batismo','Procure o batismo','batismo',w.batismo,nameVariants(q.name),'O batismo costuma trazer os pais. Muitas vezes a criança aparece só com o primeiro nome: se não achar, procure pelo nome do pai ou da mãe.');
+    online('casamento','Procure o casamento','casamento',w.casamento,[...nameVariants(q.name,4),...nameVariants(q.spouse,3)],'O casamento costuma trazer os pais dos dois.');
+    const known=[...nameVariants(q.father,4),...nameVariants(q.mother,3)];
+    online('pais','Procure o casamento dos pais','casamento',w.pais,known.length?known:surnameVariants(q.name),known.length?'Se achar, você chega aos avós desta pessoa.':'Os pais ainda são desconhecidos, então a busca é só pelo sobrenome. O que aparecer é pista, não prova.',!known.length);
+    if(d||b&&b[0]<=1896)online('obito','Procure o óbito','obito',w.obito,nameVariants(q.name,4),'O óbito pode trazer pais, cônjuge e idade.');
+    if(b&&!booksFor('batismo',w.batismo).length)notes.push('Batismo: os livros on-line de Coité vão de 1855 a 1902, e este nascimento é de '+span(b)+'.');
+    if(w.casamento&&!booksFor('casamento',w.casamento).length)notes.push('Casamento: os livros on-line vão de 1856 a 1916, fora da época provável ('+span(w.casamento)+').');
+    if(d&&!booksFor('obito',w.obito).length)notes.push('Óbito: os livros on-line vão de 1856 a 1896, e este falecimento é de '+span(d)+'.');
+    if(!b&&!d)notes.push('Sem nenhum ano, não dá para escolher os livros. Um palpite como "cerca de 1910" já basta.');
+  }else notes.push('Este guia ainda só conhece os livros de Valente, Conceição do Coité e São Domingos. Para outras cidades, ele mostra apenas os passos gerais.');
+  steps.push({id:'indice',kind:'indice',region,title:region?'Procure no registro civil da Bahia':'Procure no FamilySearch',names:nameVariants(q.name,5),text:'A busca por nome é gratuita, mas só alcança parte dos registros. Não encontrar não quer dizer que o documento não exista.'});
+  const papers=[],regs=(p,y)=>registries(p,y);
+  const add=(type,place,range,gives)=>{if(range[1]<CIVIL_START)return;/* Um período longo pode atravessar a criação do município: valem os cartórios das duas pontas. */
+    const where=[...new Set([...regs(place,range[0]),...regs(place,range[1])])];papers.push({type,range,gives,where})};
+  if(d)add('obito',q.deathPlace||q.place,d,'costuma trazer os pais, o cônjuge e os filhos');
+  if(q.spouse)add('casamento',q.place,w.casamento,'costuma trazer os pais dos dois e o nome de solteira');
+  if(b)add('nascimento',q.place,b,'costuma trazer os pais e os avós');
+  if(b&&b[1]>1894||w.casamento&&w.casamento[1]>1916)steps.push({id:'paroquia',kind:'paroquia',title:'Pergunte na paróquia',where:regs(q.place,b?b[1]:0),text:'Os livros mais novos continuam na igreja. Pergunte por batismo e casamento e se há alguma taxa.'});
+  if(papers.length)steps.push({id:'certidao',kind:'certidao',title:'Peça a certidão que falta',papers,text:'Só depois dos passos gratuitos. Uma única certidão costuma bastar: comece pela primeira da lista.'});
+  if(d&&d[1]>=1900)steps.push({id:'inventario',kind:'inventario',title:'Se deixou bens, procure o inventário',text:'O processo lista a viúva ou o viúvo e os filhos. Pergunte no fórum que atende '+(PLACES[q.deathPlace||q.place]&&(q.deathPlace||q.place)!=='outra'?PLACES[q.deathPlace||q.place]:'a cidade')+'.'});
+  const best=steps.filter(s=>s.kind==='livros'),history=placeHistory(q.place,b?b[1]:0)||placeHistory(q.deathPlace,d?d[1]:0);
+  return{steps,notes,history:region?history:'',online:best.length};
+}
+
+const PAPER={obito:'óbito',casamento:'casamento',nascimento:'nascimento'};
+/* Pedido pronto. A gratuidade só entra se a pessoa marcar, porque é uma declaração com responsabilidade legal. */
+function requestText(q,paper,free=false){
+  const b=q.birth&&asDate(q.birth)?q.birth:'',d=q.death&&asDate(q.death)?q.death:'',who=q.name+(b&&paper.type!=='nascimento'?' (nascimento: '+b+')':'');
+  const lines=['Bom dia. Preciso de uma busca e da certidão de '+PAPER[paper.type]+' em inteiro teor de:',''];
+  if(paper.type==='casamento'){lines.push(who+' e '+q.spouse+'.','Período provável: '+span(paper.range)+'. A noiva pode estar com o nome de solteira.')}
+  else lines.push(who+'.',(paper.type==='obito'?'Falecimento: '+d:'Nascimento: '+b)+'.');
+  if(paper.type!=='casamento'&&q.spouse&&paper.type==='obito')lines.push('Cônjuge: '+q.spouse+'.');
+  if(paper.type!=='casamento'&&(q.father||q.mother))lines.push('Pais: '+[q.father,q.mother].filter(Boolean).join(' e ')+'.');
+  const alt=nameVariants(q.name,3).slice(1);if(alt.length)lines.push('O nome também pode estar escrito como: '+alt.join('; ')+'.');
+  lines.push('',free?'Declaro que não tenho condições de pagar e peço a gratuidade prevista no art. 30 da Lei 6.015/1973. Como devo apresentar a declaração?':'Qual é o valor, o prazo e como faço o pedido?');
+  return lines.join('\n');
+}
+
+/* Compara dois nomes tolerando grafia antiga e sobrenome omitido. */
+function compareNames(a,b){
+  const f=s=>words(s).map(x=>fold(x).replace(/[^a-z]/g,'')).filter(x=>x&&!PARTICLES.has(x)).map(canon),x=f(a),y=f(b);
+  if(!x.length||!y.length)return '';
+  if(x[0]!==y[0])return 'diferente';
+  if(x.join(' ')===y.join(' '))return 'igual';
+  const [s,l]=x.length<=y.length?[x,y]:[y,x];
+  if(s.length===1)return 'parcial';
+  let i=0;for(const t of l)if(t===s[i])i++;
+  if(i===s.length)return 'compativel';
+  return s.slice(1).some(t=>l.includes(t))?'parcial':'sobrenome';
+}
+const LEVELS={forte:'Combina bem',possivel:'Possível',nome:'Só o nome parece',hipotese:'Hipótese',conflito:'Algo não bate',nao:'Não parece ser a mesma pessoa'};
+/* Classifica um achado. Nunca devolve "provado": isso depende de ler o original. */
+function assessFind(q,f){
+  const pro=[],con=[],same=r=>r==='igual'||r==='compativel',b=yearRange(q.birth),d=yearRange(q.death),y=/^\d{4}$/.test(f.year||'')?+f.year:0;
+  const rel=(known,found,label)=>{const r=compareNames(known,found);if(same(r))pro.push(label+' combina: '+found+'.');else if(r==='sobrenome'&&label!=='Pai')pro.push('Só o primeiro nome combina ('+label.toLowerCase()+'): '+found+'. Mulheres costumavam mudar de sobrenome.');else if(r==='diferente'||r==='sobrenome')con.push(label+' é diferente: você informou '+known+', o documento diz '+found+'.');else if(r)pro.push(label+' combina só em parte: '+found+'.');return r};
+  if(f.role==='pais'){
+    const rs=[['father','pai'],['mother','mãe']].filter(([k])=>q[k]).map(([k,l])=>{const c=[f.name,f.spouse].filter(Boolean),hit=c.find(n=>same(compareNames(q[k],n)));if(hit)pro.push('O nome do '.replace('do ',l==='mãe'?'da ':'do ')+l+' combina: '+hit+'.');return{l,hit,k}});
+    if(y&&b){if(f.event==='casamento'){if(y>=b[0]-30&&y<=b[1]+2)pro.push('A data permite: casados em '+y+', filho(a) em '+span(b)+'.');else con.push('O casamento em '+y+' fica longe do nascimento ('+span(b)+').')}}
+    const hits=rs.filter(r=>r.hit).length,couple=!!(f.name&&f.spouse);
+    if(rs.length&&!hits)con.push('Nenhum nome do documento combina com os pais que você informou.');
+    else if(rs.length===2&&hits===1&&couple)con.push('Só um dos dois nomes do casal combina.');
+    const level=con.length?'conflito':hits===2?'forte':hits===1?'possivel':'hipotese';
+    if(level==='hipotese')con.push('Nada aqui liga este casal a '+q.name+'. Mesmo sobrenome, lugar e época não provam parentesco.');
+    return{level,pro,con,next:hits===2?'Confira os nomes na imagem original.':'Falta um documento de '+q.name+' que diga quem eram os pais.'};
+  }
+  const nr=compareNames(q.name,f.name);
+  if(nr==='diferente'||nr==='sobrenome')return{level:'nao',pro,con:['O nome é diferente: '+f.name+'.'],next:'Confira se o nome foi transcrito errado olhando a imagem. Se estiver certo, siga adiante.'};
+  pro.push(nr==='igual'?'O nome é o mesmo, considerando a grafia antiga.':nr==='compativel'?'O nome é compatível, com sobrenome a mais ou a menos.':'O nome combina só em parte.');
+  const r=[['father','Pai'],['mother','Mãe'],['spouse','Cônjuge']].map(([k,l])=>rel(q[k],f[k],l)),kin=r.filter(same).length;let date=false;
+  if(y){
+    const near=(g,t,far,l)=>{if(y>=g[0]-t&&y<=g[1]+t){date=true;pro.push('A data combina com '+l+'.')}else if(y<g[0]-far||y>g[1]+far)con.push('O ano '+y+' fica longe de '+l+' ('+span(g)+').')};
+    if(f.event==='batismo'){if(b)near(b,3,8,'o nascimento')}
+    else if(f.event==='obito'){if(d)near(d,1,3,'o falecimento');else if(b&&y<b[0])con.push('O óbito em '+y+' é anterior ao nascimento.')}
+    else{if(b){if(y<b[0]+13)con.push('O casamento em '+y+' seria antes dos 13 anos.');else if(y<=b[1]+45){date=true;pro.push('A data é possível para o casamento.')}}if(d&&y>d[1])con.push('O casamento em '+y+' é posterior ao falecimento.')}
+  }
+  const full=nr!=='parcial',level=con.length?'conflito':kin>=2&&full?'forte':kin||date?'possivel':'nome';
+  return{level,pro,con,next:level==='forte'?'Abra a imagem, confira os nomes e anote livro, página e número do registro.':level==='conflito'?'Pode ser outra pessoa com o mesmo nome. Confira na imagem o que não bate.':'Para ter certeza, faltam pais ou cônjuge que combinem.'};
+}
+/* ===== Fichas para a família: Word (vai e volta), PDF e planilha ===== */
+const oneLine=s=>String(s??'').replace(/\s+/g,' ').trim();
+const sameText=(a,b)=>fold(oneLine(a))===fold(oneLine(b));
+const SHEET=[['name','Nome completo'],['birth','Nascimento'],['death','Falecimento'],['city','Lugar onde nasceu ou viveu'],['father','Pai'],['mother','Mãe'],['sex','Homem ou mulher?'],['spouse','Esposo(a) ou companheiro(a)'],['kids','Filhos (um por linha)'],['notes','O que mais você sabe'],['code','Código (não mude)']];
+const SHEET_HELP=['Escreva no espaço ao lado de cada pergunta. O que não souber, deixe em branco.','Datas: pode ser completa (12/08/1950), só o ano (1950) ou aproximada (cerca de 1950).','Se algo estiver errado, corrija por cima.','Para incluir mais alguém, use as fichas em branco no final.','Salve e devolva este mesmo arquivo, sem mudar os códigos.'];
+/* A pessoa e todos os seus antepassados cadastrados, do mais próximo ao mais distante. */
+function ancestors(people,id){
+  const by=new Map(people.map(p=>[p.id,p])),seen=new Set();let cur=[id];
+  while(cur.length){cur=cur.filter(x=>by.has(x)&&!seen.has(x));cur.forEach(x=>seen.add(x));cur=cur.flatMap(x=>[by.get(x).father,by.get(x).mother])}
+  return[...seen].map(x=>by.get(x));
+}
+/* Antepassados e quem descende deles: irmãos, tios, primos, filhos e netos.
+   Cônjuges e a família deles ficam de fora, a não ser que também tenham o mesmo sangue. */
+function bloodline(people,id){
+  const up=ancestors(people,id),seen=new Set(up.map(p=>p.id));
+  for(const a of up)for(const g of descendants(people,a.id))g.forEach(p=>seen.add(p.id));
+  return[...up,...people.filter(p=>seen.has(p.id)&&!up.includes(p))];
+}
+const kidsOf=(people,id)=>people.filter(p=>p.father===id||p.mother===id);
+/* As anotações não vão na ficha: são do usuário e podem ter dados reservados. */
+/* "visible": só estas pessoas podem ter o nome escrito, mesmo como cônjuge, pai ou mãe de alguém da ficha. */
+function sheetCards(people,list,blanks=3,visible=people){
+  const ok=new Set(visible.map(p=>p.id)),name=id=>ok.has(id)&&people.find(p=>p.id===id)?.name||'';
+  const cards=list.map(p=>({name:p.name,birth:p.birth,death:p.death,city:p.city,father:name(p.father),mother:name(p.mother),sex:({father:'Homem',mother:'Mulher'})[parentRole(people,p.id)]||'',spouse:partners(people,p.id).map(name).filter(Boolean).join('\n'),kids:kidsOf(people,p.id).map(k=>name(k.id)).filter(Boolean).join('\n'),notes:'',code:p.id}));
+  for(let i=0;i<blanks;i++)cards.push(Object.fromEntries(SHEET.map(([k])=>[k,k==='code'?'novo':''])));
+  return cards;
+}
+const cardTitle=(c,i)=>(i+1)+'. '+(c.name||'Outra pessoa da família');
+
+/* Zip sem compressão: basta para o Word abrir. */
+const CRC=Array.from({length:256},(_,n)=>{for(let k=0;k<8;k++)n=n&1?0xEDB88320^(n>>>1):n>>>1;return n>>>0});
+const crc32=b=>{let c=0xFFFFFFFF;for(const x of b)c=CRC[(c^x)&255]^(c>>>8);return(c^0xFFFFFFFF)>>>0};
+function joinBytes(parts){const out=new Uint8Array(parts.reduce((n,p)=>n+p.length,0));let at=0;for(const p of parts){out.set(p,at);at+=p.length}return out}
+function zipStore(files){
+  const enc=new TextEncoder(),body=[],dir=[];let at=0;
+  const rec=(sig,f)=>{const b=new Uint8Array(4+f.reduce((n,[s])=>n+s,0)),v=new DataView(b.buffer);v.setUint32(0,sig,true);let o=4;for(const [s,x] of f){s===2?v.setUint16(o,x,true):v.setUint32(o,x,true);o+=s}return b};
+  for(const [path,text] of files){
+    const name=enc.encode(path),data=enc.encode(text),common=[[2,0x800],[2,0],[2,0],[2,0x5A21],[4,crc32(data)],[4,data.length],[4,data.length],[2,name.length],[2,0]];
+    const head=rec(0x04034b50,[[2,20],...common]);body.push(head,name,data);
+    dir.push(rec(0x02014b50,[[2,20],[2,20],...common,[2,0],[2,0],[2,0],[4,0],[4,at]]),name);at+=head.length+name.length+data.length;
+  }
+  const d=joinBytes(dir);return joinBytes([...body,d,rec(0x06054b50,[[2,0],[2,0],[2,files.length],[2,files.length],[4,d.length],[4,at],[2,0]])]);
+}
+/* Lê um arquivo de dentro do zip. "inflate" descompacta (deflate puro), pois Word e LibreOffice comprimem ao salvar. */
+async function unzipText(bytes,path,inflate){
+  const v=new DataView(bytes.buffer,bytes.byteOffset,bytes.length),dec=new TextDecoder();let e=bytes.length-22;
+  while(e>=0&&v.getUint32(e,true)!==0x06054b50)e--;if(e<0)throw Error('zip');
+  let at=v.getUint32(e+16,true);
+  for(let n=v.getUint16(e+10,true);n>0;n--){
+    if(v.getUint32(at,true)!==0x02014b50)throw Error('zip');
+    const nl=v.getUint16(at+28,true),name=dec.decode(bytes.subarray(at+46,at+46+nl));
+    if(name===path){
+      const method=v.getUint16(at+10,true),size=v.getUint32(at+20,true),lo=v.getUint32(at+42,true),from=lo+30+v.getUint16(lo+26,true)+v.getUint16(lo+28,true),data=bytes.subarray(from,from+size);
+      if(method!==0&&method!==8)throw Error('zip');return dec.decode(method?await inflate(data):data);
+    }
+    at+=46+nl+v.getUint16(at+30,true)+v.getUint16(at+32,true);
+  }
+  throw Error('zip');
+}
+
+const xml=s=>String(s??'').replace(/[^\t\n\r\u0020-\uD7FF\uE000-\uFFFD\u{10000}-\u{10FFFF}]/gu,'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function toDocx(cards,title,now=new Date()){
+  const run=(t,o='')=>'<w:r><w:rPr>'+o+'</w:rPr>'+String(t).split('\n').map(x=>'<w:t xml:space="preserve">'+xml(x)+'</w:t>').join('<w:br/>')+'</w:r>';
+  const par=(t,o='',p='')=>'<w:p><w:pPr>'+p+'</w:pPr>'+(t===''?'':run(t,o))+'</w:p>',small='<w:color w:val="8A938D"/><w:sz w:val="16"/>';
+  const cell=(w,fill,body)=>'<w:tc><w:tcPr><w:tcW w:w="'+w+'" w:type="dxa"/>'+(fill?'<w:shd w:val="clear" w:color="auto" w:fill="'+fill+'"/>':'')+'<w:vAlign w:val="center"/></w:tcPr>'+body+'</w:tc>';
+  const card=(c,i)=>par(cardTitle(c,i),'<w:b/><w:color w:val="123C35"/><w:sz w:val="28"/>','<w:keepNext/><w:spacing w:before="320" w:after="100"/>')+
+    '<w:tbl><w:tblPr><w:tblW w:w="9638" w:type="dxa"/><w:tblBorders>'+['top','left','bottom','right','insideH','insideV'].map(b=>'<w:'+b+' w:val="single" w:sz="4" w:space="0" w:color="A8B6AE"/>').join('')+'</w:tblBorders><w:tblLayout w:type="fixed"/><w:tblCellMar><w:left w:w="110" w:type="dxa"/><w:right w:w="110" w:type="dxa"/></w:tblCellMar></w:tblPr><w:tblGrid><w:gridCol w:w="3000"/><w:gridCol w:w="6638"/></w:tblGrid>'+
+    SHEET.map(([k,l],n)=>{const keep=n<SHEET.length-1?'<w:keepNext/>':'',code=k==='code';
+      return '<w:tr><w:trPr><w:cantSplit/><w:trHeight w:val="'+({kids:1100,notes:900,code:260}[k]||440)+'" w:hRule="atLeast"/></w:trPr>'+cell(3000,'EDF2E9',par(l,code?small:'<w:b/>',keep))+cell(6638,'',par(c[k],code?small:'',keep))+'</w:tr>'}).join('')+'</w:tbl>';
+  const doc='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main"><w:body>'+
+    par('AncestrIA','<w:b/><w:color w:val="123C35"/><w:sz w:val="40"/>','<w:spacing w:after="0"/>')+par(title,'<w:sz w:val="28"/>')+par('Gerada em '+now.toLocaleDateString('pt-BR'),small)+
+    par('Como preencher','<w:b/><w:color w:val="123C35"/>','<w:spacing w:before="200" w:after="60"/>')+SHEET_HELP.map((t,i)=>par((i+1)+'. '+t,'','<w:spacing w:after="40"/>')).join('')+
+    cards.map(card).join('')+par('')+'<w:sectPr><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1134" w:right="1134" w:bottom="1134" w:left="1134" w:header="600" w:footer="600" w:gutter="0"/></w:sectPr></w:body></w:document>';
+  const H='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>',O='http://schemas.openxmlformats.org/',R=O+'officeDocument/2006/relationships';
+  return zipStore([['[Content_Types].xml',H+'<Types xmlns="'+O+'package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/word/document.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml"/><Override PartName="/word/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml"/></Types>'],
+    ['_rels/.rels',H+'<Relationships xmlns="'+O+'package/2006/relationships"><Relationship Id="rId1" Type="'+R+'/officeDocument" Target="word/document.xml"/></Relationships>'],
+    ['word/_rels/document.xml.rels',H+'<Relationships xmlns="'+O+'package/2006/relationships"><Relationship Id="rId1" Type="'+R+'/styles" Target="styles.xml"/></Relationships>'],
+    ['word/document.xml',doc],
+    ['word/styles.xml',H+'<w:styles xmlns:w="'+O+'wordprocessingml/2006/main"><w:docDefaults><w:rPrDefault><w:rPr><w:rFonts w:ascii="Arial" w:hAnsi="Arial" w:eastAsia="Arial" w:cs="Arial"/><w:sz w:val="22"/><w:lang w:val="pt-BR"/></w:rPr></w:rPrDefault><w:pPrDefault><w:pPr><w:spacing w:after="0"/></w:pPr></w:pPrDefault></w:docDefaults><w:style w:type="paragraph" w:default="1" w:styleId="Normal"><w:name w:val="Normal"/></w:style></w:styles>']]);
+}
+
+/* Tabelas do Word como linhas de células em texto. Tabela dentro de tabela é lida como texto da célula. */
+function docxTables(src){
+  const tables=[];let depth=0,row=null,cell=null,inText=false,deleted=0;
+  const un=s=>s.replace(/&(#x[\da-f]+|#\d+|amp|lt|gt|quot|apos);/gi,(m,e)=>e[0]==='#'?String.fromCodePoint(Math.min(0x10FFFF,e[1]==='x'||e[1]==='X'?parseInt(e.slice(2),16):+e.slice(1))):({amp:'&',lt:'<',gt:'>',quot:'"',apos:"'"})[e.toLowerCase()]);
+  for(const m of src.matchAll(/<(\/?)w:(tbl|tr|tc|p|t|br|cr|tab|moveFrom)(?=[\s\/>])[^>]*?(\/?)>|([^<]+)/g)){
+    const [,close,tag,self,text]=m;
+    if(text!==undefined){if(inText&&cell!==null&&!deleted)cell+=un(text);continue}
+    if(tag==='t')inText=!close&&!self;
+    else if(tag==='moveFrom'){if(!self)deleted+=close?-1:1}
+    else if(tag==='tbl'){if(self)continue;if(!close&&!depth++)tables.push([]);else if(close)depth--}
+    else if(depth!==1){if(cell!==null&&(tag==='p'&&close||tag==='br'))cell+='\n'}
+    else if(tag==='tr'){if(!close)row=[];else if(row){tables[tables.length-1].push(row);row=null}}
+    else if(tag==='tc'){if(!close)cell='';else if(cell!==null){row?.push(cell);cell=null}}
+    else if(cell!==null){if(tag==='p'&&close||tag==='br'||tag==='cr')cell+='\n';else if(tag==='tab'&&!close)cell+=' '}
+  }
+  return tables;
+}
+/* Respostas que querem dizer "não sei" não viram dado. */
+const NO_ANSWER=/^(nao sei|nao sabe|nao lembro|nao informado|nao tem|nao teve|nenhum|nenhuma|desconhecid[oa]|ignorad[oa]|[?\-_.\/ x]+)\.?$/;
+function readCards(tables){
+  const cards=[],keys=SHEET.map(([k,l])=>[k,fold(l).split(/[ (?]/)[0]]);
+  for(const t of tables){
+    const c={};
+    for(const r of t){
+      if(r.length<2)continue;const label=fold(oneLine(r[0])),k=keys.find(([,w])=>label.startsWith(w))?.[0];if(!k||k in c)continue;
+      const lines=r.slice(1).join('\n').split('\n').map(oneLine).filter(x=>x&&!NO_ANSWER.test(fold(x)));
+      c[k]=['spouse','kids','notes'].includes(k)?lines.join('\n'):lines.join(' ');
+    }
+    if('name' in c&&('father' in c||'code' in c)){for(const [k] of SHEET)c[k]??='';if(/^(esta )?viv[oa]$/.test(fold(c.death)))c.death='';cards.push(c)}
+  }
+  return cards;
+}
+/* "Maria (1950)", "- Maria, 12/08/1950" → nome e nascimento. */
+function readNames(s){
+  const out=[];
+  for(const raw of String(s).split(/[\n;,]/)){
+    let t=oneLine(raw).replace(/^(\d{1,2}\s*[.)\-ºª]+|[-•*–])\s*/,''),birth='';const m=t.match(/^(.*?)\s*[(\-–]\s*([^()]*\d{4})\s*\)?$/);
+    if(m&&asDate(m[2])){t=m[1];birth=m[2].trim()}
+    if(out.length&&asDate(t)){out[out.length-1].birth||=t;continue}
+    if(/[a-z]/.test(fold(t))&&!NO_ANSWER.test(fold(t)))out.push({name:t.slice(0,150),birth});
+  }
+  return out;
+}
+
+const LABEL={name:'Nome',birth:'Nascimento',death:'Falecimento',city:'Lugar'};
+/* Compara a ficha devolvida com o cadastro e lista o que mudou, sem alterar nada.
+   Informação nova vem marcada; troca de algo já cadastrado vem desmarcada, para o usuário decidir. */
+function planSheet(data,cards,when=''){
+  const people=data.people,by=new Map(people.map(p=>[p.id,p])),items=[],notices=[],used=new Set(),slots=[];
+  const named=n=>people.filter(p=>sameText(p.name,n));
+  cards.forEach((c,i)=>{
+    c={...c,name:c.name.slice(0,150)};let p=by.get(c.code);
+    if(p&&used.has(p.id)&&!sameText(p.name,c.name))p=null; /* ficha copiada e usada para outra pessoa */
+    if(!p){
+      if(!c.name){if(SHEET.some(([k])=>k!=='code'&&c[k]))notices.push('Uma ficha foi preenchida sem o nome da pessoa e ficou de fora.');return}
+      const s=named(c.name),b=asDate(c.birth);
+      if(s.length>1){notices.push('Há mais de uma pessoa chamada '+c.name+' no sistema. Esta ficha ficou de fora: confira à mão.');return}
+      const o=s[0]&&asDate(s[0].birth);if(s[0]&&!(b&&o&&Math.abs(b.y-o.y)>5))p=s[0];
+    }
+    if(p)used.add(p.id);slots.push({c,p,key:p?p.id:'novo:'+i});
+  });
+  for(const {c,p,key} of slots){
+    const group=p?p.name:c.name,other=p&&c.name&&compareNames(p.name,c.name)==='diferente';
+    const push=(text,op,on=true)=>items.push({group,text,on:on&&!other,op:{...op,key}});
+    if(other)notices.push('A ficha de '+p.name+' voltou com o nome '+c.name+'. Pode ser outra pessoa: confira antes de marcar.');
+    const vals={};for(const f of ['birth','death','city']){vals[f]=c[f];if(f!=='city'&&parseDate(c[f])?.kind==='invalid'){notices.push(group+': a data '+c[f]+' não existe e ficou de fora.');vals[f]=''}}
+    if(!p)push('Cadastrar '+c.name+[vals.birth&&', nascimento '+vals.birth,vals.death&&', falecimento '+vals.death,vals.city&&', '+vals.city].filter(Boolean).join(''),{type:'new',name:c.name,...vals});
+    else for(const f of ['name','birth','death','city']){const v=f==='name'?c.name:vals[f];if(v&&oneLine(p[f])!==v)push(LABEL[f]+': '+(p[f]?'trocar "'+p[f]+'" por "'+v+'"':v),{type:'set',field:f,value:v,old:p[f]},!p[f])}
+    for(const [r,l] of [['father','Pai'],['mother','Mãe']]){
+      const v=c[r].slice(0,150),cur=p&&by.get(p[r]);if(!v||cur&&sameText(cur.name,v))continue;
+      if(cur&&['igual','compativel'].includes(compareNames(cur.name,v)))items.push({group,text:l+': corrigir o nome "'+cur.name+'" para "'+v+'"',on:false,op:{type:'set',key:cur.id,field:'name',value:v,old:cur.name}});
+      else push(l+': '+(cur?'trocar "'+cur.name+'" por "'+v+'"':v),{type:'parent',role:r,name:v,old:cur?.id||''},!cur);
+    }
+    const sex=fold(c.sex),role=(p&&parentRole(people,p.id))||(/^(m$|masc|homem|pai|h$)/.test(sex)?'father':/^(f$|fem|mulher|mae)/.test(sex)?'mother':'');
+    const mates=readNames(c.spouse),known=p?partners(people,p.id).map(id=>by.get(id).name):[],fresh=mates.filter(m=>!known.some(k=>sameText(k,m.name)));
+    const kids=readNames(c.kids),mine=p?kidsOf(people,p.id):[],gone=mine.filter(k=>!kids.some(x=>sameText(x.name,k.name)));
+    const mate=fresh.length===1?fresh[0].name:!fresh.length&&mates.length===1?mates[0].name:'';let added=false;
+    for(const k of kids){
+      const same=mine.find(x=>sameText(x.name,k.name));if(same){if(k.birth&&!same.birth)items.push({group,text:'Nascimento de '+same.name+': '+k.birth,on:!other,op:{type:'set',key:same.id,field:'birth',value:k.birth,old:''}});continue}
+      const fix=gone.find(x=>['igual','compativel'].includes(compareNames(x.name,k.name)));
+      if(fix){gone.splice(gone.indexOf(fix),1);push('Filho(a): corrigir o nome "'+fix.name+'" para "'+k.name+'"',{type:'set',field:'name',value:k.name,old:fix.name},false);items[items.length-1].op.key=fix.id;continue}
+      if(!role)continue;
+      added=true;push('Filho(a): '+k.name+(k.birth?', nascimento '+k.birth:'')+(mate?' (com '+mate+')':''),{type:'child',role,name:k.name,birth:k.birth,mate});
+    }
+    const rest=[];
+    if(!role&&kids.some(k=>!mine.some(x=>sameText(x.name,k.name)))){rest.push('Filhos: '+kids.map(k=>k.name+(k.birth?' ('+k.birth+')':'')).join('; '));notices.push(group+': a ficha traz filhos, mas não diz se é homem ou mulher. Os nomes vão para as Anotações; depois, cadastre-os em "+ Filhos".')}
+    if(fresh.length&&!(added&&mate))rest.push('Esposo(a) ou companheiro(a): '+fresh.map(m=>m.name).join('; '));
+    if(c.notes)rest.push(c.notes);
+    if(rest.length&&!(p&&p.notes.includes(rest.join('\n'))))push('Anotações: '+rest.join(' | ').replace(/\n/g,' '),{type:'note',value:rest.join('\n'),when});
+  }
+  return{items,notices};
+}
+/* Aplica os itens aceitos sobre uma cópia dos dados; devolve o que não pôde ser feito. */
+function applySheet(data,ops,newId){
+  const skipped=[],ids=new Map(),touched=new Set(),order=['new','set','parent','child','note'];
+  const find=key=>data.people.find(p=>p.id===(ids.get(key)||key));
+  const create=(name,birth='')=>{const p={id:newId(),name,birth,death:'',city:'',father:'',mother:'',fatherStatus:'',motherStatus:'',notes:''};data.people.push(p);return p};
+  const link=(p,role,parent)=>{
+    const o=role==='father'?'mother':'father',old=[p[role],p[role+'Status']],known=parentRole(data.people,parent.id);
+    /* Quem já é mãe de alguém não vira pai por engano de linha, e vice-versa. */
+    if(p.id===parent.id||p[o]===parent.id||known&&known!==role)return false;p[role]=parent.id;p[role+'Status']='investigacao';
+    if(hasCycle(data.people)){[p[role],p[role+'Status']]=old;return false}touched.add(p.id);return true;
+  };
+  /* Cadastro existente com esse nome, ou um novo. Homônimos: null, para não ligar à pessoa errada. */
+  const person=(name,not)=>{const s=data.people.filter(x=>x.id!==not&&sameText(x.name,name));return s.length>1?null:s[0]||create(name)};
+  for(const op of [...ops].sort((a,b)=>order.indexOf(a.type)-order.indexOf(b.type))){
+    if(op.type==='new'){const n=create(op.name,op.birth);n.death=op.death;n.city=op.city;ids.set(op.key,n.id);touched.add(n.id);continue}
+    const p=find(op.key);if(!p)continue;
+    if(op.type==='set'){p[op.field]=op.value;touched.add(p.id)}
+    else if(op.type==='note'){p.notes=[p.notes,'Informado pela família'+(op.when?' em '+op.when:'')+':\n'+op.value].filter(Boolean).join('\n\n')}
+    else if(op.type==='parent'){const x=person(op.name,p.id);if(!x)skipped.push(op.name+' não foi ligado(a) a '+p.name+': há mais de uma pessoa com esse nome.');else if(x.id!==p[op.role]&&!link(p,op.role,x))skipped.push(op.name+' não pode ser pai ou mãe de '+p.name+'.')}
+    else if(op.type==='child'){
+      const same=data.people.filter(x=>x.id!==p.id&&sameText(x.name,op.name)),free=same.filter(x=>!x[op.role]);
+      let k=same.find(x=>x[op.role]===p.id);
+      if(!k&&free.length>1){skipped.push(op.name+' não foi ligado(a) a '+p.name+': há mais de uma pessoa com esse nome.');continue}
+      if(!k){k=free[0]||create(op.name,op.birth);if(!link(k,op.role,p)){skipped.push(op.name+' não pode ser filho(a) de '+p.name+'.');continue}}
+      if(op.birth&&!k.birth)k.birth=op.birth;touched.add(k.id);
+      const o=op.role==='father'?'mother':'father';if(op.mate&&!k[o]){const m=person(op.mate,k.id);if(!m||!link(k,o,m))skipped.push(op.mate+' não foi ligado(a) a '+k.name+'. Confira à mão.')}
+    }
+  }
+  return{skipped,touched:[...touched]};
+}
+
+/* Planilha: ponto e vírgula e BOM para o Excel em português; apóstrofo impede que um texto vire fórmula. */
+/* Sem "list", vai o cadastro inteiro com as anotações. Com "list", só essas pessoas, sem anotações e sem nomes de fora de "visible". */
+function toCsv(data,list,visible=data.people){
+  const all=!list,ok=new Set(visible.map(p=>p.id)),name=id=>ok.has(id)&&data.people.find(p=>p.id===id)?.name||'',q=v=>{v=String(v??'');if(/^[=+\-@\t\r]/.test(v))v="'"+v;return/[;"\r\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v};
+  const rows=[['Nome','Nascimento','Falecimento','Localidade','Pai','Situação do vínculo com o pai','Mãe','Situação do vínculo com a mãe','Filhos',...(all?['Anotações']:[])],...(list||data.people).map(p=>[p.name,p.birth,p.death,p.city,name(p.father),name(p.father)&&STATUS[p.fatherStatus]||'',name(p.mother),name(p.mother)&&STATUS[p.motherStatus]||'',kidsOf(data.people,p.id).map(k=>name(k.id)).filter(Boolean).join(', '),...(all?[p.notes]:[])])];
+  return '\ufeff'+rows.map(r=>r.map(q).join(';')).join('\r\n')+'\r\n';
+}
+
+/* PDF com a fonte padrão Helvetica (larguras oficiais, por mil), sem depender de biblioteca. */
+const HELV=[278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,278,278,584,584,584,556,1015,667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611,278,278,278,469,556,333,556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500,334,260,334,584];
+const winAnsi=s=>[...String(s).normalize('NFC')].map(c=>{const n=c.codePointAt(0);if(n>=32&&n<127||n>=160&&n<256)return c;const w={'–':150,'—':151,'‘':145,'’':146,'“':147,'”':148,'•':149,'…':133,'€':128}[c];if(w)return String.fromCharCode(w);const b=c.normalize('NFD')[0];return b>=' '&&b<='~'?b:'?'}).join('');
+const textWidth=(s,size)=>[...s].reduce((n,c)=>n+(HELV[c.normalize('NFD').charCodeAt(0)-32]||556),0)*size/1000;
+function wrapText(s,size,max){
+  const out=[];
+  for(const raw of String(s).split('\n')){let cur='';
+    for(let w of winAnsi(raw).split(' ')){
+      while(textWidth(w,size)>max){let n=w.length;while(n>1&&textWidth(w.slice(0,n),size)>max)n--;if(cur){out.push(cur);cur=''}out.push(w.slice(0,n));w=w.slice(n)}
+      const t=cur?cur+' '+w:w;if(textWidth(t,size)<=max)cur=t;else{out.push(cur);cur=w}
+    }
+    out.push(cur)}
+  return out;
+}
+function toPdf(cards,title,now=new Date()){
+  const W=595,H=842,M=48,LW=150,pages=[];let page,y;
+  const text=(x,y,s,size,bold,color='0.09 0.16 0.13')=>page.push('BT /F'+(bold?2:1)+' '+size+' Tf '+color+' rg '+x+' '+y.toFixed(1)+' Td ('+winAnsi(s).replace(/[\\()]/g,'\\$&')+') Tj ET');
+  const add=()=>{page=[];pages.push(page);y=H-M},GREEN='0.07 0.24 0.21';add();
+  text(M,y-16,'AncestrIA',20,true,GREEN);text(M,y-36,title,13);text(M,y-51,'Gerada em '+now.toLocaleDateString('pt-BR')+'. Para preencher à mão, imprima e escreva nos espaços em branco.',9,false,'0.4 0.45 0.42');y-=62;
+  cards.forEach((c,i)=>{
+    const rows=SHEET.filter(([k])=>k!=='code').map(([k,l])=>{const v=wrapText(c[k],10.5,W-2*M-LW-14);return{l,v,h:Math.max({kids:52,notes:44}[k]||21,v.length*13+8)}}),head=wrapText(cardTitle(c,i),12.5,(W-2*M)*.9);
+    const total=rows.reduce((n,r)=>n+r.h,0)+head.length*15+20;
+    if(y-total<M&&(total<=H-2*M||y<H/2))add();y-=12;
+    head.forEach(l=>{text(M,y-12,l,12.5,true,GREEN);y-=15});y-=5;
+    for(const r of rows){
+      /* Uma linha maior que a página continua na seguinte. */
+      for(let v=r.v,first=true;first||v.length;first=false){
+        let fit=Math.floor((y-M-8)/13);if(first&&y-r.h<M&&r.h<H-2*M||fit<1){add();fit=Math.floor((y-M-8)/13)}
+        const part=v.slice(0,fit),h=v.length<=fit&&first?r.h:part.length*13+8;v=v.slice(fit);
+        page.push('0.93 0.95 0.91 rg '+M+' '+(y-h).toFixed(1)+' '+LW+' '+h+' re f 0.66 0.71 0.68 RG 0.6 w '+M+' '+(y-h).toFixed(1)+' '+(W-2*M)+' '+h+' re S '+(M+LW)+' '+(y-h).toFixed(1)+' m '+(M+LW)+' '+y.toFixed(1)+' l S');
+        if(first)text(M+7,y-14,r.l,9.5,true);part.forEach((t,j)=>t&&text(M+LW+7,y-14-j*13,t,10.5));y-=h;
+      }
+    }
+  });
+  pages.forEach((p,i)=>{page=p;text(W-M-60,26,'Página '+(i+1)+' de '+pages.length,8,false,'0.4 0.45 0.42')});
+  const objs=['<</Type/Catalog/Pages 2 0 R/Lang(pt-BR)>>','<</Type/Pages/Count '+pages.length+'/Kids['+pages.map((_,i)=>(5+2*i)+' 0 R').join(' ')+']>>',...['Helvetica','Helvetica-Bold'].map(f=>'<</Type/Font/Subtype/Type1/BaseFont/'+f+'/Encoding/WinAnsiEncoding>>')];
+  pages.forEach((p,i)=>{const s=p.join('\n');objs.push('<</Type/Page/Parent 2 0 R/MediaBox[0 0 '+W+' '+H+']/Resources<</Font<</F1 3 0 R/F2 4 0 R>>>>/Contents '+(6+2*i)+' 0 R>>','<</Length '+s.length+'>>stream\n'+s+'\nendstream')});
+  let out='%PDF-1.4\n%\xE2\xE3\xCF\xD3\n';const at=objs.map((o,i)=>{const n=out.length;out+=(i+1)+' 0 obj\n'+o+'\nendobj\n';return n}),x=out.length;
+  out+='xref\n0 '+(objs.length+1)+'\n0000000000 65535 f \n'+at.map(n=>String(n).padStart(10,'0')+' 00000 n \n').join('')+'trailer\n<</Size '+(objs.length+1)+'/Root 1 0 R>>\nstartxref\n'+x+'\n%%EOF\n';
+  return Uint8Array.from(out,c=>c.charCodeAt(0));
+}
+/* nucleo:fim */
+const HERO='data:image/webp;base64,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';
+const $=id=>document.getElementById(id),KEY='ancestria.v2',OLD_KEY='ancestria.v1',RESCUE='ancestria.recuperacao',LAST='ancestria.ultimoBackup';
+const uid=()=>Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,10);
+const esc=s=>String(s??'').replace(/[&<>"']/g,a=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[a]));
+const get=id=>db.people.find(p=>p.id===id);
+let db=blank(),toastTimer,ackWarnings='',pendingLink=null;
+/* Dentro do formulário aberto, o aviso precisa estar na própria janela para não ficar atrás dela. */
+function toast(m){const t=$('toast');(document.querySelector('dialog[open]')||document.body).append(t);t.textContent=m;t.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.hidden=true,5000)}
+
+/* Dados ilegíveis nunca são descartados: ficam guardados para o usuário baixar. */
+function load(){
+  let raw=null;
+  try{raw=localStorage.getItem(KEY)??localStorage.getItem(OLD_KEY);db=raw?normalize(JSON.parse(raw)):blank()}
+  catch(e){db=blank();if(raw)try{localStorage.setItem(RESCUE,raw);localStorage.removeItem(KEY);localStorage.removeItem(OLD_KEY)}catch(_){}}
+  try{$('rescue').hidden=!localStorage.getItem(RESCUE)}catch(e){$('rescue').hidden=true}
+}
+/* Só troca os dados em memória se a gravação no dispositivo der certo. */
+function commit(change){
+  const next=clone(db);change(next);const down=reconcile(next);
+  try{localStorage.setItem(KEY,JSON.stringify(next))}catch(e){alert('Não foi possível salvar: armazenamento cheio ou bloqueado. Nada foi alterado. Exporte um backup antes de continuar.');return false}
+  db=next;render();
+  if(down.length)toast('Vínculo de '+down.join(', ')+' voltou para "Provável": não há mais evidência registrada.');
+  return true;
+}
+addEventListener('storage',e=>{if(e.key===KEY||e.key===null){load();render()}});
+
+function go(p){document.querySelectorAll('.page').forEach(x=>x.classList.toggle('active',x.id===p));document.querySelectorAll('.nav button').forEach(x=>{if(x.dataset.page===p){x.setAttribute('aria-current','page');x.scrollIntoView({block:'nearest',inline:'nearest'})}else x.removeAttribute('aria-current')});render();window.scrollTo(0,0)}
+document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>go(b.dataset.page));
+function opt(id,selected='',exclude='',placeholder='Não informado'){const e=$(id);e.innerHTML='<option value="">'+esc(placeholder)+'</option>'+db.people.filter(p=>p.id!==exclude).map(p=>'<option value="'+esc(p.id)+'">'+esc(p.name+(p.birth?' ('+p.birth+')':''))+'</option>').join('');e.value=selected;if(e.selectedIndex<0)e.value=''}
+function render(){
+  const search=$('searchPerson').value;
+  $('cntPeople').textContent=db.people.length;$('cntDocs').textContent=db.docs.length;
+  $('cntConfirmed').textContent=db.people.reduce((n,p)=>n+PROVEN.includes(p.fatherStatus)+PROVEN.includes(p.motherStatus),0);
+  let last=null;try{last=localStorage.getItem(LAST)}catch(e){}
+  $('lastBackup').textContent=last?'Último backup: '+new Date(last).toLocaleDateString('pt-BR')+'.':'Nenhum backup feito neste dispositivo.';
+  opt('root',db.root,'','Selecione');opt('searchPerson',search,'','Selecione ou informe manualmente');
+  renderPeople();renderDocs();renderTree();renderGuide();renderExport();
+}
+function pills(p){const r=[['father','Pai'],['mother','Mãe']].filter(([k])=>p[k]);return r.length?r.map(([k,l])=>'<span class="pill '+p[k+'Status']+'">'+l+': '+esc(get(p[k]).name)+' · '+STATUS[p[k+'Status']]+'</span>').join(''):'<span class="pill sem">Sem pai ou mãe informados</span>'}
+function renderPeople(){
+  const t=fold($('filter').value.trim()),a=db.people.filter(p=>fold(p.name+' '+p.city).includes(t));
+  $('peopleList').innerHTML=a.length?a.map(p=>'<article class="person"><div class="avatar" aria-hidden="true">'+esc(p.name.split(/\s+/).slice(0,2).map(x=>[...x][0]).join('').toUpperCase())+'</div><div><b>'+esc(p.name)+'</b><div class="muted">'+esc([p.birth&&'★ '+p.birth,p.death&&'† '+p.death,p.city].filter(Boolean).join(' • ')||'Sem data ou local')+'</div>'+pills(p)+'</div><div class="row"><button class="btn secondary small" data-act="kids" data-id="'+esc(p.id)+'">+ Filhos</button><button class="btn secondary small" data-act="tree" data-id="'+esc(p.id)+'">Ver árvore</button><button class="btn secondary small" data-act="edit" data-id="'+esc(p.id)+'">Editar</button><button class="btn danger small" data-act="delete" data-id="'+esc(p.id)+'">Excluir</button></div></article>').join(''):'<div class="empty">'+(db.people.length?'Nenhum familiar encontrado.':'Nenhum familiar cadastrado. Comece por você.')+'</div>';
+}
+$('filter').oninput=renderPeople;
+function showTree(id){if(commit(d=>{d.root=id}))go('tree')}
+$('peopleList').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;const id=b.dataset.id,p=get(id);if(!p)return;
+  if(b.dataset.act==='edit')return openPerson(id);if(b.dataset.act==='tree')return showTree(id);if(b.dataset.act==='kids')return openKids(id);
+  const kids=db.people.filter(x=>x.father===id||x.mother===id).length,docs=db.docs.filter(d=>d.person===id).length;
+  if(confirm('Excluir '+p.name+'?'+(kids?' O vínculo com '+kids+' filho(s) será desfeito.':'')+(docs?' '+docs+' evidência(s) ficará(ão) sem familiar vinculado.':'')))commit(d=>removePerson(d,id));
+};
+
+/* Formulários: fechar com alterações pendentes pede confirmação. */
+const dirty=new WeakSet();
+function tryClose(d){if(dirty.has(d)&&!confirm('Descartar as alterações não salvas?'))return false;dirty.delete(d);d.close();return true}
+for(const d of [$('personDialog'),$('docDialog')]){d.addEventListener('input',()=>dirty.add(d));d.addEventListener('close',()=>{if(d.contains($('toast')))document.body.append($('toast'))});d.addEventListener('cancel',e=>{e.preventDefault();tryClose(d)});d.querySelector('[data-close]').onclick=()=>tryClose(d)}
+addEventListener('beforeunload',e=>{if([...document.querySelectorAll('dialog[open]')].some(d=>dirty.has(d)))e.preventDefault()});
+function show(d){dirty.delete(d);d.showModal();d.scrollTop=0}
+/* Chamado pelo botão Voltar do Android; devolve false quando o app pode fechar. */
+window.ancestriaBack=()=>{const d=document.querySelector('dialog[open]');if(d){setTimeout(()=>tryClose(d));return true}if(!$('home').classList.contains('active')){go('home');return true}return false};
+
+/* Pai e mãe: digite o nome. Quem já está cadastrado aparece como sugestão; nome novo é cadastrado ao salvar. */
+const personLabel=p=>p.name+(p.birth?' ('+p.birth+')':'');
+const sameName=(name,exclude)=>db.people.filter(p=>p.id!==exclude&&fold(p.name).replace(/\s+/g,' ').trim()===fold(name).replace(/\s+/g,' ').trim());
+function syncParent(r){
+  const self=$('personId').value,typed=$(r+'Name').value.trim(),id=$(r).value,t=fold(typed);
+  $(r+'StatusBox').hidden=!typed;syncStatusHelp(r);
+  const a=id||!typed?[]:db.people.filter(p=>p.id!==self&&fold(p.name).includes(t)).slice(0,5);
+  $(r+'Pick').innerHTML=a.map(p=>'<button type="button" class="chip" data-pick="'+esc(p.id)+'">'+esc(personLabel(p))+'</button>').join('');
+  $(r+'Info').textContent=!typed?'':id?'Já cadastrado: será ligado a esta pessoa.':a.length?'Toque no nome se for uma pessoa já cadastrada.':'Será cadastrado junto ao salvar.';
+}
+for(const r of ['father','mother']){
+  $(r+'Name').addEventListener('input',()=>{$(r).value='';syncParent(r)});
+  $(r+'Pick').onclick=e=>{const b=e.target.closest('button');if(!b)return;$(r).value=b.dataset.pick;$(r+'Name').value=get(b.dataset.pick).name;dirty.add($('personDialog'));resetWarn();syncParent(r);nextField($(r+'Name'))};
+}
+function resetWarn(){ackWarnings='';$('formStatus').textContent='';$('formStatus').classList.remove('error');$('savePerson').textContent='Salvar familiar'}
+function openPerson(id,link){
+  const p=get(id)||{};pendingLink=link||null;
+  $('personTitle').textContent=p.id?'Editar familiar':link?(link.role==='father'?'Pai de ':'Mãe de ')+get(link.child).name:'Novo familiar';
+  $('personId').value=p.id||'';for(const f of ['name','birth','death','city','notes'])$(f).value=p[f]||'';
+  for(const r of ['father','mother']){$(r).value=p[r]||'';$(r+'Name').value=get(p[r])?.name||'';$(r+'Status').value=p[r+'Status']||'investigacao';syncParent(r)}
+  const kids=p.id?db.people.filter(x=>x.father===p.id||x.mother===p.id):[];
+  $('kidsInfo').textContent=kids.length?kids.length+' cadastrado(s): '+kids.map(x=>x.name).join(', ')+'.':'Nenhum filho cadastrado.';
+  resetWarn();show($('personDialog'));
+}
+$('personForm').addEventListener('input',resetWarn);
+/* Explica a escolha na hora, em vez de só reclamar ao salvar. */
+const STATUS_HELP={investigacao:'Ainda não tenho certeza.',possivel:'Há bons indícios, mas falta prova.',confirmado:'Eu sei ou conferi. Escreva em Anotações como você sabe.',oficial:'Consta em certidão, adoção ou decisão judicial. Escreva em Anotações qual é o documento.'};
+function syncStatusHelp(r){$(r+'Help').textContent=STATUS_HELP[$(r+'Status').value]||''}
+for(const r of ['father','mother']){const h=document.createElement('div');h.id=r+'Help';h.className='muted';h.style.marginTop='5px';$(r+'StatusBox').append(h);$(r+'Status').setAttribute('aria-describedby',h.id);$(r+'Status').addEventListener('change',()=>syncStatusHelp(r))}
+$('personForm').onsubmit=e=>{
+  e.preventDefault();const p={id:$('personId').value||uid()};
+  for(const f of ['name','birth','death','city','father','mother','notes'])p[f]=$(f).value.trim();
+  const fail=m=>{$('formStatus').textContent=m;$('formStatus').classList.add('error');$('formStatus').scrollIntoView({block:'nearest'})};
+  if(!p.name)return fail('Informe o nome.');
+  const added=[];
+  for(const [r,l] of [['father','o pai'],['mother','a mãe']]){
+    const typed=$(r+'Name').value.trim().replace(/\s+/g,' ');
+    if(!typed)p[r]='';
+    else if(!p[r]){
+      const same=sameName(typed,p.id);
+      if(same.length>1)return fail('Há mais de uma pessoa chamada '+typed+'. Toque no nome certo abaixo do campo.');
+      if(same.length)p[r]=same[0].id;
+      else{const n={id:uid(),name:typed};for(const k of ['birth','death','city','father','mother','fatherStatus','motherStatus','notes'])n[k]='';added.push(n);p[r]=n.id}
+    }
+    p[r+'Status']=p[r]?$(r+'Status').value:'';
+  }
+  if(added.length===2&&fold(added[0].name)===fold(added[1].name))return fail('Pai e mãe estão com o mesmo nome. Confira.');
+  if(p.father&&p.father===p.mother)return fail('Pai e mãe não podem ser o mesmo registro.');
+  const proven=[p.fatherStatus,p.motherStatus].filter(x=>PROVEN.includes(x));
+  if(proven.length&&!hasEvidence(db,p)){$('notes').focus();return fail(proven.includes('oficial')?'Escreva em Anotações qual documento oficial reconhece o vínculo. Exemplo: Certidão de nascimento, cartório de Jacobina-BA.':'Para confirmar um vínculo, escreva em Anotações como você sabe, ou registre uma evidência em Documentos.')}
+  const next=clone(db.people);upsert(next,p);next.push(...added);
+  const link=pendingLink&&next.find(x=>x.id===pendingLink.child);if(link&&!link[pendingLink.role]){link[pendingLink.role]=p.id;link[pendingLink.role+'Status']='investigacao'}
+  if(hasCycle(next))return fail('Vínculo impossível: a pessoa seria antepassada de si mesma.');
+  const {errors,warnings}=checkPerson(p,next);
+  if(errors.length)return fail(errors.join('\n'));
+  if(warnings.length&&ackWarnings!==warnings.join('\n')){ackWarnings=warnings.join('\n');$('formStatus').textContent='Confira antes de salvar:\n• '+warnings.join('\n• ');$('savePerson').textContent='Salvar mesmo assim';$('formStatus').scrollIntoView({block:'nearest'});return}
+  const wasLink=!!pendingLink;
+  if(!commit(d=>{d.people=next}))return;
+  dirty.delete($('personDialog'));$('personDialog').close();
+  if(added.length)toast('Também cadastrado: '+added.map(x=>x.name).join(' e ')+'.');
+  if(e.submitter===$('saveKids'))return openKids(p.id);
+  if(!wasLink&&!$('tree').classList.contains('active'))go('people');
+};
+
+function renderTree(){
+  const root=get(db.root),view=$('treeView'),kin=$('kin');kin.innerHTML='';
+  $('childForm').hidden=!root;if(!root){view.innerHTML='<div class="empty">Cadastre um familiar para iniciar a árvore.</div>';return}
+  const max=Number($('depth').value),names=[['Pai','Mãe'],['Avô','Avó'],['Bisavô','Bisavó'],['Trisavô','Trisavó'],['Tetravô','Tetravó']];
+  const node=(id,lv,role,child,status)=>{
+    const p=get(id),label=lv?names[lv-1][role==='father'?0:1]:'Referência';
+    if(!p)return '<li><button class="node missing" data-child="'+esc(child)+'" data-role="'+role+'"><small>'+label+'</small><b>+ Adicionar</b></button></li>';
+    const life=[p.birth&&'★ '+p.birth,p.death&&'† '+p.death].filter(Boolean).join('  ');
+    return '<li><button class="node '+(lv?status:'ref')+'" data-id="'+esc(p.id)+'"'+(lv?' title="'+STATUS[status]+'"':'')+'><small>'+label+'</small><b>'+esc(p.name)+'</b>'+(life?'<small>'+esc(life)+'</small>':'')+'</button>'+(lv<max?'<ul>'+node(p.father,lv+1,'father',p.id,p.fatherStatus)+node(p.mother,lv+1,'mother',p.id,p.motherStatus)+'</ul>':'')+'</li>';
+  };
+  view.innerHTML='<ul class="ped">'+node(root.id,0)+'</ul>';
+  const group=(t,a)=>a.length?'<div class="row"><b>'+t+' ('+a.length+'):</b>'+a.map(p=>'<button class="btn secondary small" data-root="'+esc(p.id)+'">'+esc(p.name)+'</button>').join('')+'</div>':'';
+  const lv=descendants(db.people,root.id),total=lv.reduce((n,x)=>n+x.length,0),words2=[['filho(a)','filhos'],['neto(a)','netos'],['bisneto(a)','bisnetos'],['trineto(a)','trinetos']];
+  const size=lv.map((x,i)=>x.length+' '+(words2[i]?words2[i][x.length>1?1:0]:'da '+(i+1)+'ª geração')).join(' • ');
+  kin.innerHTML=(total?'<div class="famsize"><b>Tamanho da família de '+esc(root.name)+':</b> '+size+(lv.length>1?' • '+total+' descendentes ao todo':'')+'</div>':'')+
+    group('Irmãos',db.people.filter(p=>p.id!==root.id&&((root.father&&p.father===root.father)||(root.mother&&p.mother===root.mother))))+group('Filhos',lv[0]||[])+group('Netos',lv[1]||[]);
+  renderChildForm(root);
+}
+$('treeView').onclick=e=>{const b=e.target.closest('button');if(!b)return;b.dataset.id?openPerson(b.dataset.id):openPerson('',{child:b.dataset.child,role:b.dataset.role})};
+/* Filhos: cadastro em sequência, sem sair da árvore. O que já foi digitado sobrevive às atualizações da tela. */
+let childOf='';
+/* Abre a árvore da pessoa já no campo de digitar os filhos. */
+function openKids(id){if(!commit(d=>{d.root=id}))return;go('tree');$('childForm').scrollIntoView({block:'center'});($('childRoleBox').hidden?$('childName'):$('childRole')).focus({preventScroll:true})}
+function renderChildForm(root){
+  const known=parentRole(db.people,root.id),changed=childOf!==root.id;
+  if(changed){childOf=root.id;$('childName').value='';$('childStatus').textContent='';$('childRole').value='';$('childOther').value=''}
+  if(known)$('childRole').value=known;
+  $('childRoleBox').hidden=!!known;$('childTitle').textContent='Adicionar filhos de '+root.name;$('childRoleLabel').textContent=root.name+' é mãe ou pai? *';
+  const role=$('childRole').value,ps=partners(db.people,root.id),keep=$('childOther').value;
+  $('childOtherLabel').textContent=role==='mother'?'Pai das crianças':role==='father'?'Mãe das crianças':'Outro responsável (pai ou mãe)';
+  $('childOtherBox').hidden=!ps.length;
+  $('childOther').innerHTML='<option value="">Não informado</option>'+ps.map(id=>'<option value="'+esc(id)+'">'+esc(get(id).name)+'</option>').join('');
+  $('childOther').value=changed?(ps.length===1?ps[0]:''):ps.includes(keep)?keep:'';
+}
+$('childRole').onchange=()=>{const r=get(childOf);if(r)renderChildForm(r);$('childName').focus()};
+$('childForm').onsubmit=e=>{
+  e.preventDefault();const root=get(childOf),name=$('childName').value.trim().replace(/\s+/g,' '),role=$('childRole').value,other=$('childOther').value;
+  const say=(m,bad)=>{$('childStatus').textContent=m;$('childStatus').classList.toggle('error',!!bad)};
+  if(!root)return;
+  if(!role){say('Escolha se '+root.name+' é mãe ou pai.',true);$('childRole').focus();return}
+  if(!name){say('Digite o nome.',true);$('childName').focus();return}
+  const o=role==='mother'?'father':'mother',same=sameName(name,root.id);
+  if(same.some(p=>p[role]===root.id)&&!confirm(name+' já está entre os filhos de '+root.name+'. Cadastrar outra pessoa com o mesmo nome?'))return say('');
+  /* Só oferece ligar um cadastro existente se ele estiver sem esse pai/mãe e o vínculo for possível. */
+  const linkTo=p=>{const n=clone(db.people),x=n.find(y=>y.id===p.id);x[role]=root.id;x[role+'Status']='investigacao';if(other&&!x[o]&&other!==x.id){x[o]=other;x[o+'Status']='investigacao'}return hasCycle(n)?null:n};
+  const free=same.filter(p=>!p[role]),linked=free.length===1?linkTo(free[0]):null;let people;
+  if(linked&&confirm(personLabel(free[0])+' já está cadastrado. É a mesma pessoa?\n\nOK: liga como filho(a).\nCancelar: cadastra outra pessoa com o mesmo nome.'))people=linked;
+  else{const n={id:uid(),name,birth:'',death:'',city:'',father:'',mother:'',fatherStatus:'',motherStatus:'',notes:''};n[role]=root.id;n[role+'Status']='investigacao';if(other){n[o]=other;n[o+'Status']='investigacao'}people=[...clone(db.people),n]}
+  if(!commit(d=>{d.people=people}))return;
+  $('childName').value='';say(name+' adicionado(a). Digite o próximo nome.');$('childName').focus();
+};
+$('kin').onclick=e=>{const b=e.target.closest('button');if(b)commit(d=>{d.root=b.dataset.root})};
+$('root').onchange=e=>{if(e.target.value)commit(d=>{d.root=e.target.value});else render()};$('depth').onchange=renderTree;
+
+const sources=[['FamilySearch','Registros históricos, genealogia e árvores. Exige conta gratuita.','https://www.familysearch.org/pt/Search'],['Arquivo Nacional (SIAN)','Documentos históricos e acervos brasileiros.','https://sian.an.gov.br/'],['Hemeroteca Digital Brasileira','Jornais e periódicos antigos.','https://memoria.bn.gov.br/hdb/periodico.aspx'],['Tombo.pt','Índice de acervos paroquiais portugueses.','https://tombo.pt/'],['Portal de Registros Civis','Solicitação de certidões oficiais (serviço pago).','https://www.registrocivil.org.br/'],['Portal Antenati','Registros civis históricos da Itália.','https://antenati.cultura.gov.it/']];
+$('sources').innerHTML=sources.map(s=>'<article class="card source"><h3>'+esc(s[0])+'</h3><span class="muted">'+esc(s[1])+'</span><a class="btn secondary" href="'+s[2]+'" target="_blank" rel="noopener noreferrer">Abrir fonte</a></article>').join('');
+$('searchPerson').onchange=e=>{const p=get(e.target.value);if(p){$('term').value=p.name;$('place').value=p.city;$('year').value=p.birth.match(/(?<!\d)\d{4}(?!\d)/)?.[0]||''}};
+function query(){return [$('term'),$('place'),$('year')].map(x=>x.value.trim()).filter(Boolean).join(' ')}
+$('searchForm').onsubmit=e=>{e.preventDefault();$('queryView').hidden=false;$('queryView').textContent='Consulta preparada: '+query()+'. Copie e cole na busca do acervo; se ele tiver campos separados, preencha um a um. Tente também grafias antigas do nome (Souza/Sousa, Luiz/Luís).'};
+async function copyQuery(){if(!query())return alert('Informe os dados da pesquisa.');try{if(window.AndroidBridge){AndroidBridge.copy(query());return}await navigator.clipboard.writeText(query());toast('Consulta copiada.')}catch(e){prompt('Copie esta consulta:',query())}}
+
+function openDoc(id,preset){const d=db.docs.find(x=>x.id===id)||preset||{};$('docHeading').textContent=d.id?'Editar evidência':'Registrar evidência';$('docId').value=d.id||'';$('docTitle').value=d.title||'';opt('docPerson',d.person||'');$('docType').value=d.type||'Certidão';$('docSource').value=d.source||'';$('docText').value=d.text||'';$('reviewResult').textContent='';show($('docDialog'));if(preset)dirty.add($('docDialog'))}
+function reviewText(){const txt=$('docText').value.trim(),r=findDates(txt);$('reviewResult').textContent=!txt?'Cole a transcrição para revisar.':'Triagem por padrões (não é IA): '+(r.dates.length?'datas: '+r.dates.join(', '):'nenhuma data completa reconhecida')+(r.years.length?'; anos: '+r.years.join(', '):'')+(r.invalid.length?'; ATENÇÃO, datas inexistentes: '+r.invalid.join(', '):'')+'. Confira nomes, parentesco e autenticidade no documento original.'}
+$('docForm').onsubmit=e=>{e.preventDefault();const d={id:$('docId').value||uid(),title:$('docTitle').value.trim(),person:$('docPerson').value,type:$('docType').value,source:$('docSource').value.trim(),text:$('docText').value.trim()};if(!d.title||!d.source){$('reviewResult').textContent='Informe o título e a fonte.';return}if(!commit(x=>upsert(x.docs,d)))return;dirty.delete($('docDialog'));$('docDialog').close();go('documents')};
+const sourceHtml=s=>esc(s).replace(/https?:\/\/[^\s<>]+/g,u=>{const t=u.match(/(?:&(?:quot|gt|lt|#39);|[.,;)])+$/)?.[0]||'',h=t?u.slice(0,-t.length):u;return '<a href="'+h+'" target="_blank" rel="noopener noreferrer">'+h+'</a>'+t});
+function renderDocs(){$('docList').innerHTML=db.docs.length?db.docs.map(d=>'<article class="card"><div class="row between"><h3>'+esc(d.title)+'</h3><div class="row"><button class="btn secondary small" data-action="edit" data-id="'+esc(d.id)+'">Editar</button><button class="btn danger small" data-action="delete" data-id="'+esc(d.id)+'">Excluir</button></div></div><div class="muted">'+esc(d.type)+' • '+esc(get(d.person)?.name||'Não vinculado')+'</div><p style="overflow-wrap:anywhere">Fonte: '+sourceHtml(d.source)+'</p>'+(d.text?'<div class="docbody">'+esc(d.text)+'</div>':'')+'</article>').join(''):'<div class="empty">Nenhuma evidência registrada.</div>'}
+$('docList').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.action==='edit')openDoc(b.dataset.id);else if(confirm('Excluir esta evidência?'))commit(x=>{x.docs=x.docs.filter(d=>d.id!==b.dataset.id)})};
+
+const today=()=>{const d=new Date();return [d.getFullYear(),d.getMonth()+1,d.getDate()].map(n=>String(n).padStart(2,'0')).join('-')};
+const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||/Macintosh/.test(navigator.userAgent)&&navigator.maxTouchPoints>1;
+function download(content,name,mime){
+  if(window.AndroidBridge){AndroidBridge.exportFile(content,name,mime);return}
+  if(IOS&&navigator.canShare){
+    /* No iPhone, abre Compartilhar: dali vai para WhatsApp, e-mail ou Salvar em Arquivos. */
+    const file=new File([content],name,{type:mime});
+    if(navigator.canShare({files:[file]})){navigator.share({files:[file]}).then(()=>window.ancestriaSaved(name),e=>{if(e.name!=='AbortError')saveBlob(content,name,mime)});return}
+  }
+  saveBlob(content,name,mime);
+}
+function saveBlob(content,name,mime){
+  const uri=URL.createObjectURL(new Blob([content],{type:mime})),a=document.createElement('a');a.href=uri;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(uri),1500);window.ancestriaSaved(name);
+}
+/* No Android, só é chamado depois que o arquivo foi realmente gravado. */
+window.ancestriaSaved=name=>{if(/^AncestrIA_backup/.test(name)){try{localStorage.setItem(LAST,new Date().toISOString())}catch(e){}render()}$('settingsStatus').textContent='Arquivo gerado: '+name};
+function exportData(){download(JSON.stringify(db,null,2),'AncestrIA_backup_'+today()+'.json','application/json')}
+function exportGedcom(){if(!db.people.length)return alert('Cadastre ao menos um familiar.');if(confirm('O arquivo GEDCOM inclui todas as pessoas, inclusive as vivas. Compartilhe com cuidado. Continuar?'))download(toGedcom(db),'AncestrIA_arvore_'+today()+'.ged','application/octet-stream')}
+function exportRescue(){download(localStorage.getItem(RESCUE)||'','AncestrIA_recuperacao_'+today()+'.txt','text/plain')}
+async function importData(){
+  const f=$('importFile').files[0],st=$('settingsStatus');if(!f)return alert('Escolha um arquivo JSON.');let x;
+  try{x=normalize(JSON.parse((await f.text()).replace(/^\ufeff/,'')))}catch(e){st.textContent='Arquivo inválido. Os dados não foram alterados.';return}
+  if(!confirm('Este backup tem '+x.people.length+' familiar(es), '+x.docs.length+' evidência(s) e '+x.guides.length+' busca(s). Ele substituirá os '+db.people.length+' familiar(es), '+db.docs.length+' evidência(s) e '+db.guides.length+' busca(s) atuais. Continuar?'))return;
+  if(commit(d=>Object.assign(d,x))){st.textContent='Backup restaurado.';$('importFile').value=''}
+}
+function clearData(){
+  if(!confirm('Apagar todos os familiares, evidências e buscas deste dispositivo? Faça um backup antes. Esta ação não pode ser desfeita.'))return;
+  try{for(const k of [KEY,OLD_KEY,RESCUE,LAST])localStorage.removeItem(k)}catch(e){alert('Não foi possível apagar os dados.');return}
+  db=blank();guideId='';fillGuide({});clearFind();clearSheet();$('rescue').hidden=true;render();$('settingsStatus').textContent='Dados apagados.';
+}
+/* Avanço entre campos: Enter nos textos, escolha com o dedo ou o mouse nas listas, data completa nas datas.
+   Nas listas pelo teclado, só o Enter avança: as setas mudam a opção e não podem tirar a pessoa do campo. */
+function nextField(el){
+  const all=[...el.form.querySelectorAll('input:not([type=hidden]),select,textarea,button[type=submit]')].filter(x=>!x.disabled&&x.offsetParent);
+  const n=all[all.indexOf(el)+1];if(n){n.focus();n.scrollIntoView({block:'nearest'})}
+}
+let byPointer=false;addEventListener('pointerdown',()=>{byPointer=true},true);addEventListener('keydown',()=>{byPointer=false},true);
+for(const id of ['personForm','docForm','guideForm','findForm','searchForm']){
+  const f=$(id);f.querySelectorAll('input').forEach(x=>x.enterKeyHint='next');
+  f.addEventListener('keydown',e=>{
+    if(e.key!=='Enter'||e.isComposing||e.ctrlKey||e.altKey||!e.target.matches('input,select')||e.defaultPrevented)return;
+    e.preventDefault();nextField(e.target);
+  });
+  f.addEventListener('change',e=>{if(byPointer&&e.target.matches('select'))nextField(e.target)});
+}
+for(const id of ['birth','death','gBirth','gDeath']){
+  const el=$(id);let size=0,deleting=false;el.addEventListener('focus',()=>{size=el.value.length});
+  /* Compara o tamanho em vez do tipo de evento: teclados de celular compõem o texto e não informam quando apagam. */
+  el.addEventListener('input',()=>{
+    const v=el.value,m=maskDate(v,deleting=v.length<size);size=m.length;if(m===v)return;
+    const left=v.slice(0,el.selectionStart).replace(/\D/g,'').length;el.value=m;
+    let i=0,n=0;while(i<m.length&&n<left){if(/\d/.test(m[i]))n++;i++}while(m[i]==='/')i++;el.setSelectionRange(i,i);
+  });
+  /* Data completa: avança; data que não existe: fica no campo e avisa. */
+  el.addEventListener('input',()=>{
+    if(deleting||!/^\d{2}\/\d{2}\/\d{4}$/.test(el.value)||el.selectionStart!==el.value.length)return;
+    if(parseDate(el.value).kind==='invalid')toast('A data '+el.value+' não existe. Confira.');else nextField(el);
+  });
+  el.addEventListener('blur',()=>{el.value=settleDate(el.value)});
+}
+
+/* ===== Tela do guia de busca ===== */
+let guideId='',freeCert=false;
+const guide=()=>db.guides.find(g=>g.id===guideId);
+const G_FIELDS=['name','father','mother','spouse','birth','death','place','deathPlace'];
+$('gPlace').innerHTML='<option value="">Selecione</option>'+Object.entries(PLACES).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join('');
+$('gDeathPlace').innerHTML='<option value="">A mesma ou não sei</option>'+Object.entries(PLACES).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join('');
+const gInput=f=>$('g'+f[0].toUpperCase()+f.slice(1));
+function fillGuide(g){for(const f of G_FIELDS)gInput(f).value=g[f]||'';$('gPerson').value=g.person||'';if($('gPerson').selectedIndex<0)$('gPerson').value='';$('guideError').textContent=''}
+function renderGuide(){
+  if(guideId&&!guide())guideId='';
+  opt('gPerson',$('gPerson').value,'','Outra pessoa (preencher abaixo)');
+  $('gSavedBox').hidden=!db.guides.length;
+  $('gSaved').innerHTML='<option value="">Nova busca</option>'+db.guides.map(g=>'<option value="'+esc(g.id)+'">'+esc(g.name)+'</option>').join('');$('gSaved').value=guideId;
+  $('gDelete').hidden=!guideId;renderPlan();
+}
+const chips=a=>'<div class="chips">'+a.map(n=>'<button type="button" class="chip" data-copy="'+esc('"'+n+'"')+'" aria-label="Copiar '+esc(n)+'">'+esc(n)+'</button>').join('')+'</div>';
+const link=(u,t)=>'<a class="btn small" href="'+u+'" target="_blank" rel="noopener noreferrer">'+t+'</a>';
+const FS='https://www.familysearch.org/pt/search/';
+function stepBody(s,g){
+  let h='<p>'+esc(s.text)+'</p>';
+  if(s.kind==='casa')return h+(s.ask.length?'<p><b>O que mais ajudaria descobrir:</b></p><ul>'+s.ask.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'<p>Você já tem os dados principais.</p>');
+  if(s.kind==='livros'){
+    const rolls=[...new Set(s.books.map(b=>b.roll))];
+    return h+'<p class="muted">Época provável: '+span(s.range)+'. Livros de Conceição do Coité: '+s.books.map(b=>b.from+'–'+b.to).join(', ')+'.</p><ol><li>Abra a busca e entre com sua conta gratuita. '+link(FS+'full-text','Abrir busca em texto')+'</li><li>Toque em <b>Pesquisa avançada</b>.</li><li>Em <b>Nome</b>, cole uma destas formas (toque para copiar):'+chips(s.names)+'</li><li>Em <b>Número do grupo de imagens (DGS)</b>, cole:<div class="chips">'+rolls.map(r=>'<button type="button" class="chip" data-copy="'+r+'" aria-label="Copiar número '+r+'">'+r+'</button>').join('')+'</div>'+(rolls.length>1?'Um número por vez.':'')+'</li><li>Pesquise. Se aparecer "Faça sua busca novamente", espere um pouco e repita. Se não vier nada, tente a próxima forma do nome, ou sem as aspas.</li></ol>'+(s.weak?'<div class="notice">Busca só por sobrenome: anote os casais encontrados como <b>hipótese</b>.</div>':'');
+  }
+  if(s.kind==='indice')return h+'<p>'+link(FS+(s.region?'collection/3694028':''),s.region?'Abrir registro civil da Bahia':'Abrir FamilySearch')+'</p><p>Preencha nomes e sobrenomes em campos separados. Formas para tentar:</p><ul>'+s.names.map(n=>'<li>'+esc(n)+'</li>').join('')+'</ul>';
+  if(s.kind==='paroquia')return h+(s.where.length?'<p><b>Onde perguntar:</b> paróquias de '+s.where.map(esc).join(' e ')+'.</p>':'');
+  if(s.kind==='certidao')return h+'<ol>'+s.papers.map((p,i)=>'<li><b>Certidão de '+PAPER[p.type]+'</b>: '+p.gives+'.'+(p.where.length?' Onde pedir: cartório de Registro Civil de '+p.where.map(esc).join('; depois, ')+'.':'')+' <button type="button" class="btn secondary small" data-paper="'+i+'">Ver pedido pronto</button></li>').join('')+'</ol><label class="check"><input type="checkbox" id="gFree"'+(freeCert?' checked':'')+'> Não tenho condições de pagar</label><p class="muted">A lei garante certidão gratuita a quem declara não poder pagar. Marque só se for verdade: declaração falsa traz responsabilidade civil e criminal.</p><div id="gRequest" hidden><textarea id="gRequestText" rows="11" readonly aria-label="Pedido pronto"></textarea><button type="button" class="btn small" data-copyrequest>Copiar pedido</button></div>';
+  return h;
+}
+function renderPlan(){
+  const g=guide(),box=$('guidePlan');$('guideFind').hidden=!g;if(!g){box.innerHTML='';return}
+  const open=new Set([...box.querySelectorAll('details[open]')].map(x=>x.dataset.step)),same=box.dataset.guide===g.id;box.dataset.guide=g.id;
+  const p=searchPlan(g),done=p.steps.filter(s=>g.done.includes(s.id)).length,next=p.steps.find(s=>!g.done.includes(s.id));
+  box.innerHTML='<h2>Roteiro para '+esc(g.name)+'</h2><p class="sub">'+done+' de '+p.steps.length+' passos feitos.</p>'+
+    '<div class="notice">'+(p.online?'<b>Há livros on-line que podem ajudar.</b>':'<b>Não há livro on-line para a época desta pessoa.</b>')+(p.history?'<br>'+esc(p.history):'')+p.notes.map(n=>'<br>• '+esc(n)).join('')+'</div>'+
+    '<div class="list">'+p.steps.map((s,i)=>{const ok=g.done.includes(s.id);return '<details class="card step'+(ok?' done':'')+'" data-step="'+s.id+'"'+((same?open.has(s.id):s===next)?' open':'')+'><summary><span class="num" aria-hidden="true">'+(ok?'✓':i+1)+'</span>'+esc(s.title)+(ok?' <span class="muted">(feito)</span>':'')+'</summary>'+stepBody(s,g)+'<p><button type="button" class="btn secondary small" data-done="'+s.id+'">'+(ok?'Marcar como não feito':'Marcar como feito')+'</button></p></details>'}).join('')+'</div><p class="footer">Livros conferidos no FamilySearch em '+BOOKS_CHECKED+'. O site pode ter incluído outros depois.</p>';
+}
+async function copyText(t,msg){try{if(window.AndroidBridge){AndroidBridge.copy(t);return}await navigator.clipboard.writeText(t);toast(msg)}catch(e){prompt('Copie:',t)}}
+$('guidePlan').onclick=e=>{
+  const b=e.target.closest('button');if(!b)return;const g=guide();if(!g)return;
+  if(b.dataset.copy)return copyText(b.dataset.copy,'Copiado: '+b.dataset.copy);
+  if(b.dataset.done){const id=b.dataset.done;if(!commit(d=>{const x=d.guides.find(y=>y.id===g.id);x.done=x.done.includes(id)?x.done.filter(y=>y!==id):[...x.done,id]}))return;
+    const all=[...document.querySelectorAll('#guidePlan .step')],now=guide().done.includes(id),show=now?all.find(x=>!x.classList.contains('done')):all.find(x=>x.dataset.step===id);
+    if(now)all.find(x=>x.dataset.step===id).open=false;if(show){show.open=true;show.querySelector('summary').focus();show.scrollIntoView({block:'nearest'})}return}
+  if(b.dataset.paper){$('gRequest').dataset.paper=b.dataset.paper;$('gRequest').hidden=false;writeRequest();$('gRequest').scrollIntoView({block:'nearest'});return}
+  if('copyrequest' in b.dataset)copyText($('gRequestText').value,'Pedido copiado.');
+};
+function writeRequest(){const g=guide(),i=$('gRequest').dataset.paper;if(i!==undefined)$('gRequestText').value=requestText(g,searchPlan(g).steps.find(s=>s.kind==='certidao').papers[i],freeCert)}
+$('guidePlan').onchange=e=>{if(e.target.id==='gFree'){freeCert=e.target.checked;writeRequest()}};
+$('gPerson').onchange=e=>{
+  const p=get(e.target.value);if(!p)return;const kid=db.people.find(x=>(x.father===p.id&&x.mother)||(x.mother===p.id&&x.father)),k=placeKey(p.city);
+  fillGuide({person:p.id,name:p.name,father:get(p.father)?.name,mother:get(p.mother)?.name,spouse:kid?get(kid.father===p.id?kid.mother:kid.father)?.name:'',birth:p.birth,death:p.death,place:k,deathPlace:''});
+};
+$('gSaved').onchange=e=>{guideId=e.target.value;fillGuide(guide()||{});clearFind();renderGuide()};
+$('gDelete').onclick=()=>{const g=guide();if(g&&confirm('Excluir a busca de '+g.name+'? Os familiares e as evidências não serão apagados.')){if(commit(d=>{d.guides=d.guides.filter(x=>x.id!==g.id)})){fillGuide({});clearFind()}}};
+$('guideForm').onsubmit=e=>{
+  e.preventDefault();const old=guide(),g={id:old?.id||uid(),person:$('gPerson').value,done:old?.done||[]},fail=m=>{$('guideError').textContent=m;$('guideError').scrollIntoView({block:'nearest'})};
+  for(const f of G_FIELDS)g[f]=gInput(f).value.trim();
+  if(words(g.name).length<2)return fail('Informe o nome com pelo menos um sobrenome.');
+  if(!g.place)return fail('Escolha a cidade da família.');
+  for(const [f,l] of [['birth','nascimento'],['death','falecimento']]){const p=parseDate(g[f]);if(p&&p.kind!=='date')return fail('Não entendi a data de '+l+'. Use um ano, como 1913, ou "cerca de 1913".')}
+  const b=asDate(g.birth),d=asDate(g.death);if(b&&d&&isAfter(b,d)&&b.mod!=='BEF'&&d.mod!=='AFT')return fail('O nascimento está depois do falecimento.');
+  const alive=!d&&(!b||b.y>new Date().getFullYear()-100);
+  if(alive&&!confirm('Sem data de falecimento, esta pessoa pode estar viva. Pesquise só quem já faleceu ou autorizou. Continuar?'))return;
+  /* Trocar de pessoa no formulário inicia outra busca em vez de sobrescrever a atual. */
+  if(old&&canonName(old.name)!==canonName(g.name)&&!confirm('Trocar o nome desta busca de "'+old.name+'" para "'+g.name+'"? Cancele para criar uma busca separada.')){g.id=uid();g.done=[]}
+  const prev=guideId;guideId=g.id;$('guideError').textContent='';
+  if(!commit(x=>upsert(x.guides,g))){guideId=prev;renderGuide();return}
+  if(prev!==guideId)clearFind();
+  $('guidePlan').scrollIntoView({block:'start'});
+};
+const canonName=s=>words(s).map(canon).join(' ');
+
+/* Conferência do que foi encontrado. */
+let found=null;
+function clearFind(){found=null;$('findForm').reset();$('findResult').hidden=true;syncRole()}
+function syncRole(){const p=$('fRole').value==='pais';$('fNameLabel').textContent=p?'Nome do marido, como está no documento *':'Nome, como está no documento *';$('fSpouseLabel').textContent=p?'Nome da esposa':'Cônjuge';$('fFatherBox').hidden=$('fMotherBox').hidden=p}
+$('fRole').onchange=syncRole;$('findForm').oninput=()=>{$('findResult').hidden=true;found=null};
+$('findForm').onsubmit=e=>{
+  e.preventDefault();const g=guide(),f={role:$('fRole').value,event:$('fEvent').value,name:$('fName').value.trim(),father:$('fFather').value.trim(),mother:$('fMother').value.trim(),spouse:$('fSpouse').value.trim(),year:$('fYear').value.trim(),source:$('fSource').value.trim()};
+  if(f.role==='pais')f.father=f.mother='';
+  if(!g||!f.name)return;const r=assessFind(g,f);found={g,f,r};const list=(t,a)=>a.length?'<p><b>'+t+'</b></p><ul>'+a.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'';
+  $('findResult').innerHTML='<span class="pill lv-'+r.level+'">'+LEVELS[r.level]+'</span>'+list('A favor',r.pro)+list(r.level==='hipotese'?'O que falta':'Contra',r.con)+'<p><b>Próximo passo:</b> '+esc(r.next)+'</p><p class="muted">Este resultado é uma ajuda, não uma prova. A prova é o documento original.</p><button type="button" class="btn secondary" onclick="saveFind()">Guardar em Documentos</button>';
+  $('findResult').hidden=false;$('findResult').scrollIntoView({block:'nearest'});
+};
+/* Só o que combina bem fica ligado à pessoa: evidência ligada permite marcar vínculos como confirmados. */
+function saveFind(){
+  if(!found)return;const {g,f,r}=found,who=f.role==='pais'&&f.spouse?f.name+' e '+f.spouse:f.name;
+  const text=[LEVELS[r.level]+' para '+g.name+(f.role==='pais'?' (possíveis pais)':'')+'.',f.father&&'Pai: '+f.father,f.mother&&'Mãe: '+f.mother,f.role!=='pais'&&f.spouse&&'Cônjuge: '+f.spouse,f.year&&'Ano: '+f.year,...r.pro.map(x=>'+ '+x),...r.con.map(x=>'- '+x),'Próximo passo: '+r.next].filter(Boolean).join('\n');
+  openDoc('',{title:EVENTS[f.event]+' de '+who+(f.year?', '+f.year:''),type:'Registro paroquial',source:f.source,text,person:r.level==='forte'&&get(g.person)?g.person:''});
+}
+
+/* ===== Tela das fichas ===== */
+const DOCX='application/vnd.openxmlformats-officedocument.wordprocessingml.document';
+let sheetPlan=null;
+/* O que sai da árvore: sempre a partir da pessoa de referência, e a lista de nomes aparece antes de baixar. */
+function treeExport(){
+  const blood=bloodline(db.people,db.root),list=$('expWho').value==='sangue'?blood:ancestors(db.people,db.root);return{list,blood};
+}
+function renderExport(){
+  const root=get(db.root);$('expBtn').hidden=!root;if(!root){$('expBox').hidden=true;return}
+  const {list}=treeExport();$('expTitle').textContent='Exportar a árvore de '+root.name;
+  $('expList').innerHTML='<b>'+(list.length===1?'Vai 1 pessoa':'Vão '+list.length+' pessoas')+':</b> '+esc(list.map(p=>p.name).join(', '))+'.'+($('expWho').value==='antepassados'?' No campo "Filhos" de cada um aparecem também os nomes dos filhos cadastrados.':'');
+}
+function openExport(){if(!db.people.length)return alert('Cadastre ao menos um familiar.');go('tree');toggleExport(true)}
+function toggleExport(open=$('expBox').hidden){$('expBox').hidden=!open;$('expBtn').setAttribute('aria-expanded',open);if(open)$('expBox').scrollIntoView({block:'center'})}
+$('expWho').onchange=renderExport;
+function downloadBytes(bytes,name,mime){
+  if(!window.AndroidBridge)return download(bytes,name,mime);
+  let s='';for(let i=0;i<bytes.length;i+=8192)s+=String.fromCharCode(...bytes.subarray(i,i+8192));AndroidBridge.exportBytes(btoa(s),name,mime);
+}
+const saveSheet=(kind,cards,title,name)=>kind==='docx'?downloadBytes(toDocx(cards,title),name+'.docx',DOCX):downloadBytes(toPdf(cards,title),name+'.pdf','application/pdf');
+function exportTree(kind){
+  const root=get(db.root);if(!root)return;const {list,blood}=treeExport(),slug=fold(root.name).replace(/[^a-z0-9]+/g,'_').replace(/^_|_$/g,'').slice(0,40),name='Arvore_'+slug+'_'+today();
+  if(kind==='csv')return download(toCsv(db,list,blood),name+'.csv','text/csv');
+  saveSheet(kind,sheetCards(db.people,list,3,blood),'Família de '+root.name,name);
+}
+function exportBlank(kind){saveSheet(kind,sheetCards([],[],6),'Ficha da família','Ficha_AncestrIA_em_branco')}
+function exportCsv(){if(!db.people.length)return alert('Cadastre ao menos um familiar.');if(confirm('Esta planilha leva TODAS as pessoas cadastradas, de todas as famílias, e suas anotações. Para mandar a um parente, use Exportar em Minha árvore. Continuar?'))download(toCsv(db),'AncestrIA_familiares_'+today()+'.csv','text/csv')}
+/* Limite de tamanho: um arquivo adulterado poderia crescer sem fim ao descompactar. */
+async function inflateRaw(data){
+  const rd=new Blob([data]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader(),parts=[];let n=0;
+  for(;;){const {done,value}=await rd.read();if(done)return joinBytes(parts);n+=value.length;if(n>4e7){rd.cancel();throw Error('zip')}parts.push(value)}
+}
+$('sheetFile').onchange=async e=>{
+  const f=e.target.files[0],st=$('sheetStatus');if(!f)return;clearSheet();const bad=m=>{st.textContent=m;st.classList.add('error')};st.classList.remove('error');st.textContent='Lendo a ficha…';
+  let cards;
+  try{
+    if(f.size>2e7)return bad('Arquivo grande demais para ser uma ficha.');
+    const b=new Uint8Array(await f.arrayBuffer());
+    if(b[0]!==0x50||b[1]!==0x4B)return bad('Este arquivo não é um Word .docx. Se vier em PDF, foto ou .doc antigo, peça para salvar como .docx.');
+    if(b.length&&!('DecompressionStream' in window))return bad('Este navegador é antigo e não consegue ler o Word. Atualize-o e tente de novo.');
+    cards=readCards(docxTables(await unzipText(b,'word/document.xml',inflateRaw)));
+  }catch(x){return bad('Não foi possível ler este arquivo. Confira se é a ficha em Word (.docx). Nada foi alterado.')}
+  finally{e.target.value=''}
+  if(!cards.length)return bad('Não achei nenhuma ficha do AncestrIA neste arquivo. Nada foi alterado.');
+  st.textContent='';sheetPlan=planSheet(db,cards,new Date().toLocaleDateString('pt-BR'));renderReview(f.name);
+};
+function clearSheet(){sheetPlan=null;$('sheetReview').hidden=true;$('sheetReview').innerHTML='';$('sheetStatus').textContent=''}
+function renderReview(file){
+  const {items,notices}=sheetPlan,box=$('sheetReview'),groups=[...new Set(items.map(i=>i.group))];box.hidden=false;
+  box.innerHTML='<h2>Confira o que voltou</h2><p class="muted" style="overflow-wrap:anywhere">Arquivo: '+esc(file)+'</p>'+(notices.length?'<div class="notice">'+notices.map(n=>'• '+esc(n)).join('<br>')+'</div>':'')+
+    (items.length?'<p>Nada foi guardado ainda. O que é novo já vem marcado. O que troca uma informação sua vem desmarcado: marque só se concordar.</p>'+groups.map(g=>'<h3 style="margin:16px 0 0">'+esc(g)+'</h3>'+items.map((x,i)=>x.group===g?'<label class="check" style="font-weight:400;margin:8px 0"><input type="checkbox" data-i="'+i+'"'+(x.on?' checked':'')+'><span style="overflow-wrap:anywhere;min-width:0">'+esc(x.text)+'</span></label>':'').join('')).join('')+'<div class="row" style="margin-top:16px"><button type="button" class="btn" id="sheetSave">Guardar o que está marcado</button><button type="button" class="btn secondary" id="sheetCancel">Descartar</button></div>':'<p>A ficha não traz nenhuma informação nova.</p>');
+  box.scrollIntoView({block:'start'});
+}
+$('sheetReview').onclick=e=>{
+  if(e.target.id==='sheetCancel')return clearSheet();if(e.target.id!=='sheetSave'||!sheetPlan)return;
+  const ops=[...document.querySelectorAll('#sheetReview input:checked')].map(x=>sheetPlan.items[x.dataset.i].op);if(!ops.length)return alert('Marque ao menos uma informação.');
+  const next=clone(db),{skipped,touched}=applySheet(next,ops,uid),warn=[...new Set(touched.map(id=>next.people.find(p=>p.id===id)).flatMap(p=>checkPerson(p,next.people).warnings.map(w=>p.name+': '+w)))];
+  if(warn.length&&!confirm('Confira antes de guardar:\n• '+warn.slice(0,8).join('\n• ')+(warn.length>8?'\n• e mais '+(warn.length-8):'')+'\n\nGuardar mesmo assim?'))return;
+  if(!commit(d=>{d.people=next.people}))return;
+  clearSheet();$('sheetStatus').classList.remove('error');$('sheetStatus').textContent='Informações guardadas.'+(skipped.length?' Atenção: '+skipped.join(' '):' Veja em Familiares ou em Minha árvore.');
+};
+
+$('heroImg').src=HERO;load();render();
+navigator.storage?.persist?.().catch(()=>{});
+/* Publicado em um endereço https: funciona sem internet e pode ser instalado. No arquivo local e no Android, nada muda. */
+if(/^https?:$/.test(location.protocol)&&!window.AndroidBridge){
+  const l=document.createElement('link');l.rel='manifest';l.href='manifest.webmanifest';document.head.append(l);
+  navigator.serviceWorker?.register('sw.js').catch(()=>{});
+  $('iosTip').hidden=!IOS||navigator.standalone===true||matchMedia('(display-mode: standalone)').matches;
+}
+</script></body></html>
